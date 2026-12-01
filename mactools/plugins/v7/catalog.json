@@ -1,6 +1,6 @@
 {
   "catalogID" : "com.ggbond.mactools.plugins",
-  "generatedAt" : "2026-11-30T16:45:26Z",
+  "generatedAt" : "2026-12-01T12:35:21Z",
   "minimumHostVersion" : "1.2.1",
   "pluginKitVersion" : 7,
   "plugins" : [
@@ -20826,9 +20826,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "cf1729520fe68221c42e91e801ee042dbd5501c5ff9d61765dd36c1559de4c96",
-        "size" : 691826,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-24/notes.mactoolsplugin.zip"
+        "sha256" : "b6e717753d66017b220c3a0390df4028088377c823d24e96f93a4921f97686c9",
+        "size" : 691890,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-25/notes.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -20918,7 +20918,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-24",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-25",
       "requirements" : {
         "applications" : [
 
@@ -20949,7 +20949,7 @@
         ]
       },
       "summary" : "在小巧的窗口中书写纯 Markdown 笔记。",
-      "version" : "1.24.1"
+      "version" : "1.25.1"
     },
     {
       "actions" : {
@@ -32500,6 +32500,6 @@
   "schemaVersion" : 3,
   "signature" : {
     "algorithm" : "ed25519",
-    "value" : "IDsUfdUvH2hWG8mHtWS+KHzkubxb7e/PCAIt5uvmSLXgf9gb/vh+ZtV3bvIA0fVCR2wdO+iqKoNNbry8EtKSAA=="
+    "value" : "89IysGMpj1P5frnDy4TKj/kWT27XBsAtNZ3tJD9uLHd2vazfqurjDJLiTPipGL9DejwIZR8UYxuGcGRqjUWiAw=="
   }
 }
