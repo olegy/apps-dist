@@ -3,6 +3,40 @@
 What is new in each Tinycast Lite release. The update window shows the section of the version it
 offers.
 
+## 1.3.0
+
+### New
+
+- **Secrets** - passwords from KeePass vaults in the launcher.
+- **Reasoning effort for OpenAI, Anthropic and Gemini API keys.** A connection in Settings → AI can declare effort levels, and the model pickers offer them; Default sends none.
+
+### Changes
+
+- **Colour icons** - Launcher commands, system actions, shell commands, quicklinks, quick actions, vaults and every Settings tab show a white symbol on a colour tile.
+- **Pasted entries go to Hidden.** In Clipboard History when Hide pasted entries on, Tab switches between Hidden and the history.
+- **→ opens more from Clipboard History and Snippets.** On a text entry it opens Quick Actions; on an image it shows the picture full-window, and a snippet's text opens full-window too, with ↑↓ to scroll.
+- **⌘, opens the settings of the feature you are in**, from Clipboard History, Snippets, Secrets, File Search, Emoji, Quick AI, Shell Commands, Quicklinks, Quick Actions, Menu Search and Leader Key.
+- **File Search.** Multi-word queries match across a file's name and its folders, and a pasted or partial path such as `/etc/hosts` or `~/Downloads` is listed first. Hidden files are left out unless **Include hidden files** is on, and agent worktree folders are ignored.
+
+### Removed
+
+- **Switch Windows** with their shortcuts and deeplink.
+- **Compact Shortcuts**, the round buttons beside the compact bar.
+- **Raycast extensions**: the store, installs, extension commands, `tinycast://extensions/…` and `raycast://` links, and the Extensions row in a backup. Installed extensions are deleted on the first launch.
+
+### Fixes
+
+- **Toggle Hidden Files and Toggle Stage Manager** work on macOS 27 when the setting was never changed.
+- **Menus open over full-screen apps.** Settings, AI Chat and command output pop-up menus no longer stay on the desktop Space.
+- **AI Chat** no longer crashes when an accessibility tool reads a chat that shows a sent file.
+- **Anthropic replies** are no longer cut off at 4,096 tokens; each model's own output limit is used.
+- **Compact mode** opens as the bar again after you expanded it and summoned the palette within Pop to Root Search.
+- **A shortcut of a switched-off feature** (Quicklinks, Shell Commands, Quick Actions, Apple Shortcuts) no longer captures its key from the app in front.
+- **Clipboard and images.** A deleted copied file is no longer retried, and images copied from sandboxed apps stay images.
+- **Shortcut prompts and Translate.** Dismissing an Apple Shortcut's own prompt is not reported as a failure, and Translate no longer asks for a language you do not need.
+- **Define Word** lays out bilingual dictionaries by sense.
+- **Smaller fixes.** The ⌘1–⌘9 numbers show only when ⌘ is held on its own, a Settings editor stays on screen, and File Search no longer shows a doubled slash at the disk root.
+
 ## 1.2.0
 
 ### Changes
