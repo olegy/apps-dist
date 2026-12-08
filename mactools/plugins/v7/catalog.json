@@ -1,6 +1,6 @@
 {
   "catalogID" : "com.ggbond.mactools.plugins",
-  "generatedAt" : "2026-12-01T12:35:21Z",
+  "generatedAt" : "2026-12-08T17:31:26Z",
   "minimumHostVersion" : "1.2.1",
   "pluginKitVersion" : 7,
   "plugins" : [
@@ -23091,9 +23091,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "d7da5426d159e6684d2cae936a438888945472aea5273764c97ec1d3965a2797",
-        "size" : 525408,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/screenshot.mactoolsplugin.zip"
+        "sha256" : "fbc31e28cefc0caa513d87e0172f9fef25765f96313bf4d37016605586463205",
+        "size" : 1285669,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-26/screenshot.mactoolsplugin.zip"
       },
       "permissions" : [
         "screen-recording"
@@ -23219,7 +23219,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-26",
       "requirements" : {
         "applications" : [
 
@@ -23284,7 +23284,7 @@
         }
       },
       "summary" : "区域和窗口截图、标注、文字与二维码识别、贴图、滚动截图和录屏。",
-      "version" : "1.14.1"
+      "version" : "1.26.1"
     },
     {
       "actions" : {
@@ -32500,6 +32500,6 @@
   "schemaVersion" : 3,
   "signature" : {
     "algorithm" : "ed25519",
-    "value" : "89IysGMpj1P5frnDy4TKj/kWT27XBsAtNZ3tJD9uLHd2vazfqurjDJLiTPipGL9DejwIZR8UYxuGcGRqjUWiAw=="
+    "value" : "jRfdkSW81Chthu6gUX+in+YbeA4tOklf0+iX7bnY+XVQhc54BVq0CtgUjTTjJyIJpn25RVxijTDqO55mcCfhAw=="
   }
 }
