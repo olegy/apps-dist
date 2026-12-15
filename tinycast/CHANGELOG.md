@@ -3,6 +3,32 @@
 What is new in each Tinycast Lite release. The update window shows the section of the version it
 offers.
 
+## 1.4.0
+
+### New
+
+- **Search Firefox** finds your Firefox bookmarks and history, most recent first. F1/F2 switch between them; ↵ opens a page, ⌘↵ in a private window. Firefox doesn't have to be running.
+- **Secrets locks open vaults after a time without use**: 5, 15 or 30 minutes, an hour or never (Settings › Secrets).
+- **Secrets shows an entry's fields beside the list**, so nothing needs opening; ⌘↵ and ⌘C paste or copy the password straight from the list.
+- **Every hotkey opens its feature fresh, and pressing it again brings back where you left off.** Pop to Root Search is gone.
+
+### Changes
+
+- **Clipboard History is redesigned**: filters (All, Text, Images, Links, Colors) sit beside the search field and step with F1/F2, the date sections are gone, and Hide pasted entries becomes an Inbox of what you haven't pasted yet. ⌘Y opens an image in Quick Look and ⌘T opens Quick Actions on a text entry. Copied files are no longer recorded.
+- **Quicklinks and Shell Commands are managed in the palette.** Search Quicklinks and Search Shell Commands are full-width lists with Favorites and Disabled sections, an identical ⌘K menu in root search and in the list, and no Show in root search or Pin. Both are removed from their Settings panes.
+- **Quicklink, Snippet and Shell Command editors use the whole window** and hold every property of an item, including alias, shortcut and folder. A shell command's output and confirmation are one After Running choice.
+- **Search Snippets ranks its matches** by whole word, word start, then inside a word. ↵ opens a snippet in your editor and ⇥ its full view.
+- **Keyboard**: PageUp/PageDown and Home/End work in every list, Esc hides the palette at once, going back keeps the highlighted row, and the scrollbar shows when the keyboard scrolls. ⌘⌫ no longer deletes an entry; ⌃X does.
+- **Denser, more consistent lists and a slimmer bottom bar**; key combinations show as single keycaps, and the emoji picker names the selected emoji.
+- **Fix Grammar and Rewrite** mark added words in the result and removed words in the original.
+- **Settings is reorganised**: Backup and About move into General, Permissions and Updates live on the About page, and the sidebar groups panes by how they are used.
+- **Copy Deeplink is one command** in root search. The `tinycast://open?id=…` link, which could run any entry from a web page without asking, is gone.
+
+### Removed
+
+- **AI Chat, Quick AI and Apple Intelligence**, with MCP servers, saved chats and `tinycast://chat/` links. Providers move to Settings › Quick Actions.
+- **Search Menu Bar Items**
+
 ## 1.3.0
 
 ### New
