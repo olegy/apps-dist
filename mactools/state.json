@@ -1,7 +1,7 @@
 {
   "app": "c33fde671617b12d78f4b627b540b5a4fc446c5421c1732e3df093e9d61c0fe3",
   "appBuild": "84.28",
-  "buildNumber": 28,
+  "buildNumber": 29,
   "plugins": {
     "action-grid": "59ffe829e57f646d888cdab861416560280e62f21383168af67a900ce955cfe1",
     "activity-bar": "b509e820157fc4e38e3401e52d16c908fe48b2c481981df13368656745b00220",
@@ -52,7 +52,6 @@
     "mouse-enhancer": "dc6a8d783080c1314d6e2acb694c9d0ce33d89b431d26fc3ba7523f055160e1d",
     "night-shift": "250c115e7b9c53bdb8d775242f2af070031bd3c86e74a19ca3ad09be4a5eb7cc",
     "notch-hover-panel": "aa6c6484e98af65c38c46af5d419d5b067e7f5181a08bd152c62ed03b59cdc6a",
-    "notes": "a4a9d36ecf08799a744ea19b20a6cf92bdd415cc89e3be27a7728f5087624101",
     "physical-clean-mode": "f7e91f79e21a16e46777767bab3d3bcbe635741768132f8e8ceedf78be435a58",
     "power-status": "3b263c6c9ac0aa046562ee0354ba2f5b26a44aba909ce479de378c9426e7e659",
     "quit-apps": "6aa4c8982fdadff40df450a5171d8b342b1affd1fc02126a20ff23d1fd8fa2ca",
@@ -77,5 +76,5 @@
     "xcode-clean": "919a1df463776ed01e8c57f9c26c0efb04f5b221421146587a56baea77ddce47",
     "zsh-config": "5a3996278f5109f51452d20bec75f7b0af3269abe80508aa7a64f52ecf982278"
   },
-  "sourceCommit": "a43916fcbdb587bac0d43e31cafe8f2ddf02036b"
+  "sourceCommit": "e07d56e1365ec2f9faa32cef6ceeba2307a344b5"
 }
