@@ -1,6 +1,6 @@
 {
   "catalogID" : "com.ggbond.mactools.plugins",
-  "generatedAt" : "2026-12-16T15:32:44Z",
+  "generatedAt" : "2026-12-17T15:20:00Z",
   "minimumHostVersion" : "1.2.1",
   "pluginKitVersion" : 7,
   "plugins" : [
@@ -234,11 +234,11 @@
           "summary" : "在指標附近開啟使用者設定的常用操作網格。"
         }
       },
-      "minimumHostVersion" : "1.3.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "179dd8912cba6fdb01d1032c0314021da1c05935030143ff33f28df9c5898546",
-        "size" : 310016,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/action-grid.mactoolsplugin.zip"
+        "sha256" : "f2a7f13956eca8d2064503bfc9b0c342fc8200babffd968407e0807e181fad74",
+        "size" : 309990,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/action-grid.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -326,7 +326,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -357,7 +357,7 @@
         ]
       },
       "summary" : "在指针附近打开用户配置的常用操作网格。",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -714,9 +714,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "cecb44773c038843b6050dadc57f3717ccf59d0cb98e7d098d420cb210b348b1",
-        "size" : 519085,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/activity-bar.mactoolsplugin.zip"
+        "sha256" : "08c9f6fe2a99831e310d93880c6394d698b086cd2cd654f9e70980951af7ad90",
+        "size" : 519083,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/activity-bar.mactoolsplugin.zip"
       },
       "permissions" : [
         "inputMonitoring"
@@ -811,7 +811,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -842,7 +842,7 @@
         ]
       },
       "summary" : "统计输入、前台应用使用时长和 AI 编程活动",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -1247,9 +1247,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "9959f0c4fef5251412efc93f2a05788df5471dfa56c217eebc845742cbdfee36",
+        "sha256" : "252b691a7e48d81e2dbd49385606c044282c663418285e973b672bd5b194d532",
         "size" : 614808,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/ai-assistant.mactoolsplugin.zip"
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/ai-assistant.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility",
@@ -1342,7 +1342,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -1404,7 +1404,7 @@
         ]
       },
       "summary" : "划词调用 AI 翻译、总结、润色等",
-      "version" : "0.14.1"
+      "version" : "0.28.1"
     },
     {
       "capabilities" : {
@@ -1571,9 +1571,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "d17adce0a5d48702cc951734dbd3665572124754aa669fffcb15344b048aab57",
-        "size" : 288921,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/ai-usage.mactoolsplugin.zip"
+        "sha256" : "6447b3960693e17210e2442e92c862965b89c4f6bf855d2a270200718f2d0ad6",
+        "size" : 288912,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/ai-usage.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -1665,7 +1665,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -1696,7 +1696,7 @@
         ]
       },
       "summary" : "查看 Codex 与 Claude Code 订阅额度和重置时间",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -1940,9 +1940,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "85e5449f489ea5fab3251904747ef0986465af7798d9481a6d8aa368d94a73bb",
-        "size" : 205670,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/app-hotkey.mactoolsplugin.zip"
+        "sha256" : "444ecd0eef962c12aa14985ba4f2228348cebb25e73fb224f4f894f186c577d5",
+        "size" : 205671,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/app-hotkey.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -2031,7 +2031,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -2062,7 +2062,7 @@
         ]
       },
       "summary" : "为常用应用绑定全局快捷键，快速打开或切换到前台",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -2340,9 +2340,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "63930d7a752b67527d56d93b58c8cd2e728f779a43086ece07937fee652c9e2e",
+        "sha256" : "c3126a95037e3f1de3fc63c2244af024b6c8b35d3453896487e3202bc288553c",
         "size" : 200913,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/app-volume.mactoolsplugin.zip"
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/app-volume.mactoolsplugin.zip"
       },
       "permissions" : [
         "system-audio-recording"
@@ -2433,7 +2433,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -2497,7 +2497,7 @@
         ]
       },
       "summary" : "分别调节正在播放音频的应用音量",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -2857,9 +2857,9 @@
       },
       "minimumHostVersion" : "2.2.0",
       "package" : {
-        "sha256" : "ed6780574b813b5acb3b87ae9d48c4938702d3687eace5b174f9d548e18e66fa",
-        "size" : 105151,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/appearance.mactoolsplugin.zip"
+        "sha256" : "699b9967fde4c7cdf53b79ea62d1a990fe12183c9b4b202f4d330bda049f58b4",
+        "size" : 105155,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/appearance.mactoolsplugin.zip"
       },
       "permissions" : [
         "automation"
@@ -2948,7 +2948,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -2985,7 +2985,288 @@
         }
       },
       "summary" : "切换系统亮色与深色外观",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
+    },
+    {
+      "capabilities" : {
+        "panelItems" : [
+          "row"
+        ],
+        "settings" : "form"
+      },
+      "category" : "audio",
+      "discovery" : {
+        "alternativePluginIDs" : [
+
+        ],
+        "goalCategories" : [
+          "media"
+        ],
+        "keywords" : [
+          "apple music",
+          "lyrics",
+          "desktop lyrics",
+          "music",
+          "karaoke",
+          "歌词",
+          "桌面歌词"
+        ],
+        "localizedSynonyms" : {
+          "ar" : [
+            "كلمات الأغاني",
+            "موسيقى"
+          ],
+          "de" : [
+            "Liedtexte",
+            "Musik"
+          ],
+          "en" : [
+            "apple music lyrics",
+            "desktop lyrics",
+            "music"
+          ],
+          "es" : [
+            "letras",
+            "música"
+          ],
+          "fr" : [
+            "paroles",
+            "musique"
+          ],
+          "ja" : [
+            "歌詞",
+            "ミュージック"
+          ],
+          "ko" : [
+            "가사",
+            "음악"
+          ],
+          "pt" : [
+            "letras",
+            "música"
+          ],
+          "ru" : [
+            "тексты",
+            "музыка"
+          ],
+          "tr" : [
+            "şarkı sözleri",
+            "müzik"
+          ],
+          "zh-Hans" : [
+            "Apple Music 歌词",
+            "桌面歌词",
+            "音乐"
+          ],
+          "zh-Hant" : [
+            "Apple Music 歌詞",
+            "桌面歌詞",
+            "音樂"
+          ]
+        },
+        "relatedPluginIDs" : [
+
+        ],
+        "useCases" : [
+          {
+            "id" : "show-desktop-lyrics",
+            "title" : {
+              "ar" : "كلمات Apple Music",
+              "de" : "Apple Music Liedtexte",
+              "en" : "Apple Music Lyrics",
+              "es" : "Letras de Apple Music",
+              "fr" : "Paroles Apple Music",
+              "ja" : "Apple Music 歌詞",
+              "ko" : "Apple Music 가사",
+              "pt" : "Letras do Apple Music",
+              "ru" : "Тексты Apple Music",
+              "tr" : "Apple Music Şarkı Sözleri",
+              "zh-Hans" : "Apple Music 歌词",
+              "zh-Hant" : "Apple Music 歌詞"
+            }
+          }
+        ]
+      },
+      "displayName" : "Apple Music 歌词",
+      "id" : "apple-music-lyrics",
+      "localizedMetadata" : {
+        "ar" : {
+          "displayName" : "كلمات Apple Music",
+          "summary" : "اعرض كلمات الأغاني من Apple Music في الزاوية العلوية اليمنى من الشاشة مع تأثير زجاجي."
+        },
+        "de" : {
+          "displayName" : "Apple Music Liedtexte",
+          "summary" : "Zeigt Apple-Music-Liedtexte mit Glas-Effekt in der oberen rechten Bildschirmecke an."
+        },
+        "en" : {
+          "displayName" : "Apple Music Lyrics",
+          "summary" : "Show frosted-glass Apple Music lyrics in the top-right corner of the screen."
+        },
+        "es" : {
+          "displayName" : "Letras de Apple Music",
+          "summary" : "Muestra letras de Apple Music con efecto de vidrio esmerilado en la esquina superior derecha de la pantalla."
+        },
+        "fr" : {
+          "displayName" : "Paroles Apple Music",
+          "summary" : "Affiche les paroles Apple Music avec un effet verre dépoli dans le coin supérieur droit de l’écran."
+        },
+        "ja" : {
+          "displayName" : "Apple Music 歌詞",
+          "summary" : "Apple Musicの歌詞をすりガラス効果付きで画面の右上に表示します。"
+        },
+        "ko" : {
+          "displayName" : "Apple Music 가사",
+          "summary" : "Apple Music 가사를 유리 효과와 함께 화면 오른쪽 상단에 표시합니다."
+        },
+        "pt" : {
+          "displayName" : "Letras do Apple Music",
+          "summary" : "Mostra letras do Apple Music com efeito de vidro fosco no canto superior direito da tela."
+        },
+        "ru" : {
+          "displayName" : "Тексты Apple Music",
+          "summary" : "Показывайте тексты песен Apple Music с эффектом матового стекла в правом верхнем углу экрана."
+        },
+        "tr" : {
+          "displayName" : "Apple Music Şarkı Sözleri",
+          "summary" : "Apple Music şarkı sözlerini buzlu cam efektli olarak ekranın sağ üst köşesinde gösterin."
+        },
+        "zh-Hans" : {
+          "displayName" : "Apple Music 歌词",
+          "summary" : "在屏幕右上角显示毛玻璃效果的 Apple Music 桌面歌词"
+        },
+        "zh-Hant" : {
+          "displayName" : "Apple Music 歌詞",
+          "summary" : "在螢幕右上角顯示毛玻璃效果的 Apple Music 桌面歌詞"
+        }
+      },
+      "minimumHostVersion" : "1.3.1",
+      "package" : {
+        "sha256" : "44ecaea89f0922723f5f97d77ac3139c96c2c1ff445fab14b9fd80ff0a99681b",
+        "size" : 265793,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/apple-music-lyrics.mactoolsplugin.zip"
+      },
+      "permissions" : [
+        "automation"
+      ],
+      "pluginKitVersion" : 7,
+      "preferencesBackup" : {
+        "exclusions" : [
+          "permissions",
+          "local-policy"
+        ],
+        "status" : "partial"
+      },
+      "presentation" : {
+        "documentationURL" : "https://github.com/ggbond268/MacTools#plugins-and-settings",
+        "examples" : [
+          {
+            "id" : "primary-use",
+            "text" : {
+              "ar" : "اعرض كلمات الأغاني من Apple Music في الزاوية العلوية اليمنى من الشاشة مع تأثير زجاجي.",
+              "de" : "Zeigt Apple-Music-Liedtexte mit Glas-Effekt in der oberen rechten Bildschirmecke an.",
+              "en" : "Show frosted-glass Apple Music lyrics in the top-right corner of the screen.",
+              "es" : "Muestra letras de Apple Music con efecto de vidrio esmerilado en la esquina superior derecha de la pantalla.",
+              "fr" : "Affiche les paroles Apple Music avec un effet verre dépoli dans le coin supérieur droit de l’écran.",
+              "ja" : "Apple Musicの歌詞をすりガラス効果付きで画面の右上に表示します。",
+              "ko" : "Apple Music 가사를 유리 효과와 함께 화면 오른쪽 상단에 표시합니다.",
+              "pt" : "Mostra letras do Apple Music com efeito de vidro fosco no canto superior direito da tela.",
+              "ru" : "Показывайте тексты песен Apple Music с эффектом матового стекла в правом верхнем углу экрана.",
+              "tr" : "Apple Music şarkı sözlerini buzlu cam efektli olarak ekranın sağ üst köşesinde gösterin.",
+              "zh-Hans" : "在屏幕右上角显示毛玻璃效果的 Apple Music 桌面歌词",
+              "zh-Hant" : "在螢幕右上角顯示毛玻璃效果的 Apple Music 桌面歌詞"
+            }
+          }
+        ],
+        "license" : "GPL-3.0-only",
+        "longDescription" : {
+          "ar" : "اعرض كلمات الأغاني من Apple Music في الزاوية العلوية اليمنى من الشاشة مع تأثير زجاجي.",
+          "de" : "Zeigt Apple-Music-Liedtexte mit Glas-Effekt in der oberen rechten Bildschirmecke an.",
+          "en" : "Show frosted-glass Apple Music lyrics in the top-right corner of the screen.",
+          "es" : "Muestra letras de Apple Music con efecto de vidrio esmerilado en la esquina superior derecha de la pantalla.",
+          "fr" : "Affiche les paroles Apple Music avec un effet verre dépoli dans le coin supérieur droit de l’écran.",
+          "ja" : "Apple Musicの歌詞をすりガラス効果付きで画面の右上に表示します。",
+          "ko" : "Apple Music 가사를 유리 효과와 함께 화면 오른쪽 상단에 표시합니다.",
+          "pt" : "Mostra letras do Apple Music com efeito de vidro fosco no canto superior direito da tela.",
+          "ru" : "Показывайте тексты песен Apple Music с эффектом матового стекла в правом верхнем углу экрана.",
+          "tr" : "Apple Music şarkı sözlerini buzlu cam efektli olarak ekranın sağ üst köşesinde gösterin.",
+          "zh-Hans" : "在屏幕右上角显示毛玻璃效果的 Apple Music 桌面歌词",
+          "zh-Hant" : "在螢幕右上角顯示毛玻璃效果的 Apple Music 桌面歌詞"
+        },
+        "publisher" : "MacTools",
+        "screenshots" : [
+
+        ],
+        "supportURL" : "https://github.com/ggbond268/MacTools/issues"
+      },
+      "privacy" : {
+        "allowsUserConfiguredDomains" : false,
+        "dataObserved" : [
+          "media-playback-state"
+        ],
+        "dataPersisted" : [
+          "plugin-configuration"
+        ],
+        "diagnosticExportsContainUserData" : false,
+        "networkDomains" : [
+
+        ],
+        "networkUse" : "none",
+        "processesSensitiveUserContent" : false,
+        "retention" : {
+          "policy" : "user-controlled"
+        },
+        "telemetry" : "none"
+      },
+      "relationships" : {
+        "includedPackIDs" : [
+
+        ],
+        "relatedPluginIDs" : [
+
+        ],
+        "suggestedRecipeIDs" : [
+
+        ],
+        "supersedesPluginIDs" : [
+
+        ]
+      },
+      "releaseChannel" : null,
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
+      "requirements" : {
+        "applications" : [
+          {
+            "bundleID" : "com.apple.Music",
+            "name" : "Music"
+          }
+        ],
+        "architectures" : [
+          "arm64",
+          "x86_64"
+        ],
+        "executables" : [
+
+        ],
+        "hardware" : [
+
+        ],
+        "minimumMacOSVersion" : "14.0",
+        "permissionIDs" : [
+          "automation"
+        ],
+        "requiresRelaunch" : false,
+        "setupComplexity" : "simple"
+      },
+      "setup" : {
+        "optionalSurfaces" : [
+
+        ],
+        "steps" : [
+
+        ]
+      },
+      "summary" : "在屏幕右上角显示毛玻璃效果的 Apple Music 桌面歌词",
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -3233,9 +3514,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "854a624dd2f34ddd7b63d9223f465c099a23b46d8582deb97b91b228fa7b4b6d",
-        "size" : 403517,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/apple-shortcuts.mactoolsplugin.zip"
+        "sha256" : "871c531e172095699f993980b292a9c474f16f32c825cec74856507680825994",
+        "size" : 403516,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/apple-shortcuts.mactoolsplugin.zip"
       },
       "permissions" : [
         "automation"
@@ -3324,7 +3605,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
           {
@@ -3388,7 +3669,7 @@
         ]
       },
       "summary" : "发现并运行现有的 Apple 快捷指令。",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -3693,9 +3974,9 @@
       },
       "minimumHostVersion" : "2.1.0",
       "package" : {
-        "sha256" : "5425a6fd16b94e95e322630687284e4773e8d2122d8cf6cfbd642b2a19c17380",
-        "size" : 84401,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/auto-hide-dock.mactoolsplugin.zip"
+        "sha256" : "1d6bc6e94d205b97d24a5d96faf0f634aa550fd96610e2ab3136a2c4547a4c4a",
+        "size" : 84405,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/auto-hide-dock.mactoolsplugin.zip"
       },
       "permissions" : [
         "automation"
@@ -3783,7 +4064,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -3814,7 +4095,7 @@
         ]
       },
       "summary" : "自动隐藏程序坞，提供更干净的桌面环境",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -4214,9 +4495,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "312b1f35421bb1e38449594b10fbe7ad6571dca1c893c8f55b9ae5b7455002d0",
-        "size" : 101197,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/auto-hide-menu-bar.mactoolsplugin.zip"
+        "sha256" : "0cf3d7beaddfc2494d12646fc328a05901c2a7692d43cb399797dc2c3122c470",
+        "size" : 101194,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/auto-hide-menu-bar.mactoolsplugin.zip"
       },
       "permissions" : [
         "automation"
@@ -4304,7 +4585,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -4335,7 +4616,7 @@
         ]
       },
       "summary" : "自动隐藏菜单栏，提供更完整的屏幕显示空间",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -4727,9 +5008,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "7562ff7e2f86e8019459ea3325328e5080de6c750e590f0eecf908d322b2ee2c",
-        "size" : 469831,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/auto-input.mactoolsplugin.zip"
+        "sha256" : "81ff92ab459a2a081339f35bc0a070188118e4a8bf41ff3a9c6ad9842967d5aa",
+        "size" : 469799,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/auto-input.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -4818,7 +5099,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -4879,7 +5160,7 @@
         ]
       },
       "summary" : "按应用记住并自动切换输入法",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -5358,9 +5639,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "a07bc566f1335cc96ab328383c04ed41e268cc850b8f6d3f7baa3697ed58f00b",
-        "size" : 240391,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/battery-charge-limit.mactoolsplugin.zip"
+        "sha256" : "1937277cccd1e08c606038368ebd10968962864989ff521e4da262be3e5b24ba",
+        "size" : 240390,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/battery-charge-limit.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -5449,7 +5730,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -5541,7 +5822,7 @@
         ]
       },
       "summary" : "设置电池充电上限，达到上限后停止充电；不自动恢复，由用户决定何时继续充电",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -5701,11 +5982,11 @@
           "summary" : "查看日期、節假日和系統行程"
         }
       },
-      "minimumHostVersion" : "2.0.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "d4700da5d8a7450985f669136c2cd03a72e372fd2b53ae3d904f52e02565c331",
-        "size" : 385206,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/calendar.mactoolsplugin.zip"
+        "sha256" : "d9c1166d9902418277dabf53bb8e70a3fe16bf1cfd3c227b9da47a812d218298",
+        "size" : 408373,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/calendar.mactoolsplugin.zip"
       },
       "permissions" : [
         "calendarFullAccess",
@@ -5764,7 +6045,8 @@
       "privacy" : {
         "allowsUserConfiguredDomains" : false,
         "dataObserved" : [
-          "calendar-events"
+          "calendar-events",
+          "reminders"
         ],
         "dataPersisted" : [
           "plugin-configuration"
@@ -5795,7 +6077,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -5857,7 +6139,7 @@
         ]
       },
       "summary" : "查看日期、节假日和系统日程",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -6556,11 +6838,11 @@
           "summary" : "搜尋記錄並管理可重複使用的片段和已儲存項目。"
         }
       },
-      "minimumHostVersion" : "2.0.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "92e3520c6f6913d36f149d5b45853d466e66e4f4920f8d747b1c3bfd3fa2eea0",
-        "size" : 3041968,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/clipboard.mactoolsplugin.zip"
+        "sha256" : "a53eb6e1905d97856abbd04dd05844cba3258434aa41349aef67a4853dd599e4",
+        "size" : 3106034,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/clipboard.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -6653,7 +6935,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -6749,7 +7031,7 @@
         }
       },
       "summary" : "搜索历史记录并管理可重复使用的片段和已存项目。",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -6957,9 +7239,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "29610f39e48f6b1e713aa6b067335a9ec0c24e9e46527066a34db1a312e0320e",
-        "size" : 72806,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/clipboard-clear.mactoolsplugin.zip"
+        "sha256" : "1d1d4c375c7eaca52cf406c80d5c98d004af67d399763bb590ce23890105c6f9",
+        "size" : 72803,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/clipboard-clear.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -7047,7 +7329,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -7078,7 +7360,7 @@
         ]
       },
       "summary" : "一键清空当前剪贴板内容",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -7316,9 +7598,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "b898d8db303164dd3056636da82e37ac4f6819abb19df7172712b836823bd86b",
-        "size" : 275422,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/cloudflare-r2.mactoolsplugin.zip"
+        "sha256" : "5426b26647e39c3b116c7bc2c7c4e2c92a12b6b28e8ce45586a5ffaec2e3f332",
+        "size" : 275415,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/cloudflare-r2.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -7409,7 +7691,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -7470,7 +7752,7 @@
         ]
       },
       "summary" : "上传文件到 Cloudflare R2",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -7650,9 +7932,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "053e16573eb557c4ec5f8e185d488b508728a7e069b0e42fb93702f0a1f6bec9",
-        "size" : 729513,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/com.mactools.plugin.storage-explorer.mactoolsplugin.zip"
+        "sha256" : "ac5ed73c3cfa7967358d33943315a686fa7007569d061b6ac44bc7aedf568572",
+        "size" : 729510,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/com.mactools.plugin.storage-explorer.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -7756,7 +8038,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -7787,7 +8069,7 @@
         ]
       },
       "summary" : "以层级视图直观分析磁盘占用，找出大文件，在审阅确认后移至废纸篓",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "capabilities" : {
@@ -7941,9 +8223,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "a594d7c64123e99f19cc481a971e710118b535f4a87f9cb17939e5f78165fcdc",
-        "size" : 422345,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/container-indicator.mactoolsplugin.zip"
+        "sha256" : "49480d682bab8a18ab4a05c413668a545a5046187e984fe9a2adcc8f3854da47",
+        "size" : 456350,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/container-indicator.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -8031,7 +8313,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -8092,7 +8374,7 @@
         ]
       },
       "summary" : "查看并控制 container 服务、容器与虚拟机",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "capabilities" : {
@@ -8248,9 +8530,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "ea61069b60df19f0fd313ecb2685ec4a7b7399ff406793c56bea71ed7bb51a8a",
-        "size" : 673586,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/device-battery.mactoolsplugin.zip"
+        "sha256" : "43bbb79aa2f7f025b39bfe05b513344897f115a8e07f06a84c7b2d7a71eadeab",
+        "size" : 673594,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/device-battery.mactoolsplugin.zip"
       },
       "permissions" : [
         "inputMonitoring"
@@ -8339,7 +8621,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -8370,7 +8652,7 @@
         ]
       },
       "summary" : "查看 Mac、Apple 移动设备、蓝牙外设和雷柏/迈从鼠标电量",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -8620,9 +8902,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "46389172d60dfa081593b1d073d06406d7c27bf9b8abd96d5ff451d0ee12eb8f",
-        "size" : 925514,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/disk-clean.mactoolsplugin.zip"
+        "sha256" : "1b56b159bfd0f5d275a51b2ed2b9336d5b2cd7244adcda9fec821b48c766fa73",
+        "size" : 925518,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/disk-clean.mactoolsplugin.zip"
       },
       "permissions" : [
         "full-disk-access"
@@ -8727,7 +9009,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -8758,7 +9040,7 @@
         ]
       },
       "summary" : "扫描系统缓存、开发产物与残留安装包，默认移到废纸篓，执行前校验路径安全",
-      "version" : "3.14.1"
+      "version" : "3.28.1"
     },
     {
       "actions" : {
@@ -9005,6 +9287,61 @@
                 }
               },
               {
+                "automaticEligible" : true,
+                "description" : {
+                  "ar" : "اضبط الشاشة المدمجة على سطوع محدد.",
+                  "de" : "Stelle das integrierte Display auf eine bestimmte Helligkeit ein.",
+                  "en" : "Set the built-in display to a specific brightness.",
+                  "es" : "Ajusta la pantalla integrada a un brillo específico.",
+                  "fr" : "Règle l’écran intégré sur une luminosité précise.",
+                  "ja" : "内蔵ディスプレイを指定の明るさに調整します。",
+                  "ko" : "내장 디스플레이를 지정한 밝기로 조절합니다.",
+                  "pt" : "Ajusta a tela integrada para um brilho específico.",
+                  "ru" : "Устанавливает заданную яркость встроенного дисплея.",
+                  "tr" : "Yerleşik ekranı belirli bir parlaklığa ayarlar.",
+                  "zh-Hans" : "将内建显示屏调节到指定亮度。",
+                  "zh-Hant" : "將內建顯示器調整到指定亮度。"
+                },
+                "externalInvocation" : "unavailable",
+                "id" : "set-built-in-brightness",
+                "keywords" : [
+                  "brightness",
+                  "built-in display",
+                  "percent"
+                ],
+                "parameters" : [
+                  {
+                    "id" : "percent",
+                    "isRequired" : true,
+                    "kind" : "integer",
+                    "portability" : "portable"
+                  }
+                ],
+                "permissionIDs" : [
+
+                ],
+                "risk" : "safe",
+                "surfaces" : [
+                  "workflow",
+                  "automatic-rule"
+                ],
+                "systemImage" : "sun.max",
+                "title" : {
+                  "ar" : "ضبط سطوع الشاشة المدمجة",
+                  "de" : "Helligkeit des integrierten Displays einstellen",
+                  "en" : "Set Built-In Display Brightness",
+                  "es" : "Ajustar el brillo de la pantalla integrada",
+                  "fr" : "Régler la luminosité de l’écran intégré",
+                  "ja" : "内蔵ディスプレイの明るさを設定",
+                  "ko" : "내장 디스플레이 밝기 설정",
+                  "pt" : "Definir o brilho da tela integrada",
+                  "ru" : "Установить яркость встроенного дисплея",
+                  "tr" : "Yerleşik ekran parlaklığını ayarla",
+                  "zh-Hans" : "设置内建显示屏亮度",
+                  "zh-Hant" : "設定內建顯示器亮度"
+                }
+              },
+              {
                 "automaticEligible" : false,
                 "description" : {
                   "ar" : "ضبط سطوع الشاشة",
@@ -9221,9 +9558,9 @@
       },
       "minimumHostVersion" : "2.2.0",
       "package" : {
-        "sha256" : "e0330a7c5f664069eaff4359214942872e2628cc6b53d7bcef2ee4487f00f7a8",
-        "size" : 379351,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/display-brightness.mactoolsplugin.zip"
+        "sha256" : "5e34bc0ba8d8e41a2e8483cee1682a42bbdf2694525fe6c86061686e1e116137",
+        "size" : 409232,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/display-brightness.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -9311,7 +9648,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -9372,7 +9709,7 @@
         ]
       },
       "summary" : "快速调节每个显示器的亮度",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -9630,9 +9967,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "a303816caf121ff2e7b6b7cfccca4497a2bd371bffd7e2b40b21a22e41df6935",
-        "size" : 120954,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/display-resolution.mactoolsplugin.zip"
+        "sha256" : "3f1bd0d720379897a152baa17d0c92d6a15f52bef8494232d0020352132c0cee",
+        "size" : 120944,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/display-resolution.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -9720,7 +10057,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -9781,7 +10118,7 @@
         ]
       },
       "summary" : "查看并切换每个显示器的分辨率",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -10004,9 +10341,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "46487c7ac9d514d1a858571bbbbefc635754625f27ca441d6d29559e0a08f361",
+        "sha256" : "f4efa4cd97a18cf099c77e4d5da3a22476a44a8f94b55e0996eea5bee8c97964",
         "size" : 76020,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/display-sleep.mactoolsplugin.zip"
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/display-sleep.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -10094,7 +10431,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -10125,7 +10462,7 @@
         ]
       },
       "summary" : "一键让所有显示器立即进入休眠",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -10419,9 +10756,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "4cc9e158120f55897af706e6f73e52474ef4806c34e1b48a9a6dfc7da71f914a",
-        "size" : 80131,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/display-true-color.mactoolsplugin.zip"
+        "sha256" : "5b0bb1cfb7a270f8227e220173ee10c11b21a66cc09322d3b78cc5b6c6941ed9",
+        "size" : 80140,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/display-true-color.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -10509,7 +10846,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -10540,7 +10877,7 @@
         ]
       },
       "summary" : "自动调节显示器颜色以适应环境光",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -10834,9 +11171,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "845184646c7f8c886f524410746663b64fbbbdfbbd542e67e80df196a00fe135",
-        "size" : 253919,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/display-volume.mactoolsplugin.zip"
+        "sha256" : "f1e6c906194e098e9c40b74ea33bb15164fade7257cae852945768f92aa83e01",
+        "size" : 253908,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/display-volume.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -10924,7 +11261,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -10984,7 +11321,7 @@
         ]
       },
       "summary" : "快速调节每个显示器的音量",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "capabilities" : {
@@ -11127,9 +11464,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "7c2eb77a4ff7452e7fcdd2598d8b716286a73c16f62eaedd0797cfd64233f2a6",
-        "size" : 166116,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/dock-click-minimize.mactoolsplugin.zip"
+        "sha256" : "b4f25d93b04cb3340b6f6430141e5de2c37e434df8d215468bb4dbf154fbe35c",
+        "size" : 166126,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/dock-click-minimize.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility",
@@ -11218,7 +11555,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -11280,7 +11617,7 @@
         ]
       },
       "summary" : "点击活跃 App 的程序坞图标即可将其隐藏（如 Windows）。",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -11572,9 +11909,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "1b89f94b6b084a8ab1ddd98af9c098494378d225315719068180365cd213d705",
-        "size" : 136875,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/dock-lock.mactoolsplugin.zip"
+        "sha256" : "088555b0453e18b239a2ca9bd765d5b0e2d70fd0bbf82819abf2dbc167179cf6",
+        "size" : 136882,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/dock-lock.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -11662,7 +11999,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -11723,7 +12060,7 @@
         ]
       },
       "summary" : "防止程序坞在多显示器之间意外移动",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -11906,9 +12243,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "4bed564a02d02ea867c00ac08fdcd4f909ce75a01b49fab2122bd96f9e5ae2a8",
+        "sha256" : "74119918746d5108bb2ed384fef1571866abc07ab194e7dbd2478ad291660cd0",
         "size" : 234131,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/duo-status.mactoolsplugin.zip"
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/duo-status.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -12000,7 +12337,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -12031,7 +12368,7 @@
         ]
       },
       "summary" : "通过独立图标或应用主图标查看电量、网络与输出音量状态",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -12257,9 +12594,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "a5ca2db6bef4962b9821174cd4790d100e235cac504d81c449417a3696739353",
-        "size" : 111829,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/eject-disk.mactoolsplugin.zip"
+        "sha256" : "2340ff15fd77edd419a7113caaec5246182fd8f204f70d785ca1818ab0793f7c",
+        "size" : 111832,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/eject-disk.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -12347,7 +12684,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -12378,7 +12715,7 @@
         ]
       },
       "summary" : "推出所有可移动磁盘",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -12586,9 +12923,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "1e61b1d2889d22bb0fc42c17b0b4fff5303318d8ec35b6afc1a8ba7930a4176f",
-        "size" : 94819,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/empty-trash.mactoolsplugin.zip"
+        "sha256" : "f21811fa2c01512d7ccb021ca32345e6444aafcf4f9add0e2667720440c5aafd",
+        "size" : 94824,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/empty-trash.mactoolsplugin.zip"
       },
       "permissions" : [
         "automation"
@@ -12676,7 +13013,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -12707,7 +13044,7 @@
         ]
       },
       "summary" : "清空废纸篓中的所有项目",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -12978,9 +13315,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "92ae535777e9b1b6503d9a84584559a72205f05671c1cbda49ecad24bbd72ce0",
-        "size" : 260487,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/fan-control.mactoolsplugin.zip"
+        "sha256" : "9a20b9d25cee7444fdd592ea256203d073082b1281830a2f608bcb5833929aa5",
+        "size" : 260490,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/fan-control.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -13068,7 +13405,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -13160,7 +13497,7 @@
         ]
       },
       "summary" : "管理风扇转速预设，支持自动、全速和自定义策略",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -13373,9 +13710,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "1cb64c1496f8da1fda2d6d78fe43adf84d4b3d01a51e517588c92729ecb45ce7",
-        "size" : 195750,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/fix-damaged-app.mactoolsplugin.zip"
+        "sha256" : "efdba7405a6799b0d7c45663336fafd69a2707f4f1e873bfd27dcd50809bf55a",
+        "size" : 195753,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/fix-damaged-app.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -13463,7 +13800,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -13494,7 +13831,7 @@
         ]
       },
       "summary" : "移除隔离属性，解决「已损坏」或「不受信任」提示",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -13783,9 +14120,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "86d87e8c44ddf3a562068c6af5ebeb3640a667af5326022f1a3bbf312339efde",
-        "size" : 171222,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/hide-notch.mactoolsplugin.zip"
+        "sha256" : "2187dcab067917cd7b11c819091d82909371d02000281b30ca776c19b435feb9",
+        "size" : 171223,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/hide-notch.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -13873,7 +14210,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -13904,7 +14241,7 @@
         ]
       },
       "summary" : "自动遮挡刘海屏顶部区域",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -14325,9 +14662,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "34f74781edb87923c9a7c1641775514de8c6b3760736d33ddc691a4add061c3d",
-        "size" : 509698,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/homebrew.mactoolsplugin.zip"
+        "sha256" : "6f8ac3ce55d84d5cd5dc0072fa0b7c90a251d8e1cdf39a84c153106cc6dae830",
+        "size" : 509706,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/homebrew.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -14418,7 +14755,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -14479,7 +14816,7 @@
         ]
       },
       "summary" : "管理 Homebrew 包、库仓库并执行系统诊断",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -14808,11 +15145,11 @@
           "summary" : "將輸入對應至操作。"
         }
       },
-      "minimumHostVersion" : "1.3.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "b37f30736aae7c1234dfec0de630205b5e1d240ff73d23289a8c443dd73fa6e1",
-        "size" : 329526,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/input-remapping.mactoolsplugin.zip"
+        "sha256" : "26f21e1103979b7246e8c8c8ac07244141d1d7bdfe909031a4aa6cf8f5bad73d",
+        "size" : 330609,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/input-remapping.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility",
@@ -14901,7 +15238,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -14963,7 +15300,7 @@
         ]
       },
       "summary" : "将输入映射为操作",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -15282,9 +15619,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "32733024db9e6f98f1f1fe11fc40e9ec736955a34e9543828a31ecda458ca5bb",
-        "size" : 624146,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/ip-overview.mactoolsplugin.zip"
+        "sha256" : "0123a216579cf195cf1217650ac7847bdb671344248d1d8fb0b49e6b57b0ea48",
+        "size" : 626806,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/ip-overview.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -15368,6 +15705,8 @@
           "api6.ipify.org",
           "ipapi.co",
           "ipwho.is",
+          "api.internetdata.io",
+          "api.ip2location.io",
           "res.wx.qq.com",
           "www.google.com",
           "www.cloudflare.com",
@@ -15404,7 +15743,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -15455,7 +15794,7 @@
         }
       },
       "summary" : "查看出口 IP、本地 IP、归属地与网络测速摘要",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -15863,9 +16202,9 @@
       },
       "minimumHostVersion" : "2.2.0",
       "package" : {
-        "sha256" : "217025c2a8d6f9c32954f796ec028c20bac84753c96b8c6c3a2b0cd49fb54011",
-        "size" : 243086,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/keep-awake.mactoolsplugin.zip"
+        "sha256" : "675657628778b587545f9661a7b80faa6d627124a0aa5d7a0bee2a5fbf827f90",
+        "size" : 243087,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/keep-awake.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -15954,7 +16293,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -15985,7 +16324,7 @@
         ]
       },
       "summary" : "保持 Mac 唤醒；可选保持屏幕常亮或让屏幕工具继续工作。MacBook 合盖运行要求连接电源",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -16142,9 +16481,9 @@
       },
       "minimumHostVersion" : "2.1.0",
       "package" : {
-        "sha256" : "25bd9b9233fa503edf206266184c068e1397340fc8d8aa2d9b44b6035eebbf40",
-        "size" : 341320,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/key-stats.mactoolsplugin.zip"
+        "sha256" : "ff6bebd6f5736aa8f9fe4d1ad55ac1da2d80d4be6deaa5b4faaf39616f86846f",
+        "size" : 341310,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/key-stats.mactoolsplugin.zip"
       },
       "permissions" : [
         "inputMonitoring"
@@ -16235,7 +16574,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -16266,7 +16605,7 @@
         ]
       },
       "summary" : "统计每个按键与触控板的使用次数，保留近七天数据",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -16687,9 +17026,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "f03ee5e8778a025096abf471685bb5a0b36be0e37f202300b37ee3f8baa318a0",
-        "size" : 471149,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/launch-control.mactoolsplugin.zip"
+        "sha256" : "2145233397ffc4510cc3a0fa2b77d94ac1363197d365e93c2b6b37ba902f04ce",
+        "size" : 471152,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/launch-control.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -16780,7 +17119,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -16811,7 +17150,7 @@
         ]
       },
       "summary" : "查看和管理 launchctl 启动项",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -17068,11 +17407,11 @@
           "summary" : "用全域快速鍵或選單列打開 App 網格，搜尋並啟動。"
         }
       },
-      "minimumHostVersion" : "1.3.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "2bdd474ec292295f3496fff391c72059d939fe32081959842332e04d7668b9da",
-        "size" : 631781,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/launchpad.mactoolsplugin.zip"
+        "sha256" : "c91eb819de6102baa5899dd2e558ffc6f8c174afe22bde6dd5e29332f8c66215",
+        "size" : 631704,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/launchpad.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -17160,7 +17499,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -17191,7 +17530,7 @@
         ]
       },
       "summary" : "用全局热键或菜单栏打开应用网格，搜索并启动。",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -17402,9 +17741,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "3863aeb70cccdba969fe05a9f3721a5d230c7e9438f7a3d95b071adccc003b19",
-        "size" : 74180,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/lock-screen.mactoolsplugin.zip"
+        "sha256" : "3334d42ef4c2952f037f8b359f1c3635b5ca95b8681a0be4aaea2647353d19e9",
+        "size" : 74186,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/lock-screen.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -17492,7 +17831,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -17523,7 +17862,7 @@
         ]
       },
       "summary" : "一键立即锁定屏幕，进入密码解锁界面",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -18252,11 +18591,11 @@
           "summary" : "搜尋並集中調整目前 Mac 的常用設定"
         }
       },
-      "minimumHostVersion" : "1.3.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "215e30d708c8e3e04eb756d7a3bf8ec717484c0c63c9d03b38d1b4bc7f5a4b29",
-        "size" : 1210000,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/mac-settings.mactoolsplugin.zip"
+        "sha256" : "876fb8ae086881b5e2069d77a1dd8999fc694208d3490b27e3c06fcb783844aa",
+        "size" : 1209849,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/mac-settings.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -18369,7 +18708,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -18435,7 +18774,7 @@
         }
       },
       "summary" : "搜索并集中调整当前 Mac 的常用设置",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -18689,9 +19028,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "9232068b8d60b2c78bb3e6a558c50a7229dff7d3dd640f1b742d87fdad76558c",
-        "size" : 526797,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/menu-bar-hidden.mactoolsplugin.zip"
+        "sha256" : "d99db6dfdfa0a772b24cd1121bc608b46580a281d70f270aaf4fcd250602a1d3",
+        "size" : 526798,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/menu-bar-hidden.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility",
@@ -18784,7 +19123,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -18846,7 +19185,7 @@
         ]
       },
       "summary" : "菜单栏图标隐藏功能的设置与弹窗界面",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -19148,9 +19487,9 @@
       },
       "minimumHostVersion" : "2.1.0",
       "package" : {
-        "sha256" : "53c98e8eccb73e14629b0faded5efc19f810eb2be651b22e00b1b65db154c2cb",
-        "size" : 79493,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/microphone-mute.mactoolsplugin.zip"
+        "sha256" : "d93088e691469d5f4eb9a32046c3aa0b67a60a848f9659c1faabfe620b855315",
+        "size" : 79501,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/microphone-mute.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -19238,7 +19577,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -19269,7 +19608,7 @@
         ]
       },
       "summary" : "快速静音或恢复默认麦克风输入",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -19517,9 +19856,9 @@
       },
       "minimumHostVersion" : "2.1.0",
       "package" : {
-        "sha256" : "d28a0567a612891f4a20ce0a14c5e023925a301896b77b53bc309c3414716951",
-        "size" : 170897,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/middle-click.mactoolsplugin.zip"
+        "sha256" : "03db1b3de3e8934aa6e6c1f07b6c4ae3b79c8966da2db1228c6e9438865a6f97",
+        "size" : 170904,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/middle-click.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -19607,7 +19946,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -19668,7 +20007,7 @@
         ]
       },
       "summary" : "触控板轻点 → 模拟鼠标中键",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -19858,9 +20197,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "2564b897b521f6eb8c79a92657e569e70517f6d6de4f64f4303c0f78ab599b8b",
-        "size" : 211080,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/mouse-enhancer.mactoolsplugin.zip"
+        "sha256" : "119887faaf3027e8ac8371352f6612bc07ad34318b8249e73ad150be7be66e55",
+        "size" : 211081,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/mouse-enhancer.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility",
@@ -19949,7 +20288,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -20011,7 +20350,7 @@
         ]
       },
       "summary" : "分别调整鼠标与触控板的滚动方向",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -20300,9 +20639,9 @@
       },
       "minimumHostVersion" : "2.2.0",
       "package" : {
-        "sha256" : "80015c40e6f485e1d66b6e0dbd399d8cc0c4a2a4773f11e1a0b163a76d7837ec",
-        "size" : 86761,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/night-shift.mactoolsplugin.zip"
+        "sha256" : "3edab48f034b061267c2fa1aba18d1c63cdb387843b2f94dcb44d866262cdd15",
+        "size" : 86768,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/night-shift.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -20391,7 +20730,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -20422,7 +20761,7 @@
         ]
       },
       "summary" : "降低蓝光，使屏幕颜色更暖",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -20514,58 +20853,58 @@
       "localizedMetadata" : {
         "ar" : {
           "displayName" : "لوحة تحويم Dynamic Island",
-          "summary" : "أظهر لوحة MacTools عند تمرير المؤشر بجانب Dynamic Island أو التحرك لأعلى من أسفله."
+          "summary" : "افتح لوحة MacTools عند إبقاء المؤشر فوق Dynamic Island."
         },
         "de" : {
           "displayName" : "Dynamic-Island-Schwebepanel",
-          "summary" : "MacTools-Bedienfeld einblenden, wenn der Zeiger neben der Dynamic Island schwebt oder von direkt darunter nach oben bewegt wird."
+          "summary" : "MacTools-Bedienfeld öffnen, wenn der Zeiger auf der Dynamic Island ruht."
         },
         "en" : {
           "displayName" : "Dynamic Island Hover Panel",
-          "summary" : "Slide out the MacTools panel when the pointer hovers beside the Dynamic Island or moves up from directly below it."
+          "summary" : "Open the MacTools panel when the pointer rests over the Dynamic Island."
         },
         "es" : {
           "displayName" : "Panel al pasar por Dynamic Island",
-          "summary" : "Muestra el panel de MacTools al pasar el puntero junto a Dynamic Island o moverlo hacia arriba desde justo debajo."
+          "summary" : "Abre el panel de MacTools al dejar el puntero sobre Dynamic Island."
         },
         "fr" : {
           "displayName" : "Panneau de survol de Dynamic Island",
-          "summary" : "Affichez le panneau MacTools lorsque le pointeur survole le bord de Dynamic Island ou remonte depuis juste en dessous."
+          "summary" : "Ouvrez le panneau MacTools lorsque le pointeur s’arrête sur Dynamic Island."
         },
         "ja" : {
           "displayName" : "Dynamic Island ホバーパネル",
-          "summary" : "ポインタを Dynamic Island の横に重ねるか、真下から上へ動かすと MacTools パネルを表示します。"
+          "summary" : "ポインタを Dynamic Island の上に置くと MacTools パネルを開きます。"
         },
         "ko" : {
           "displayName" : "Dynamic Island 호버 패널",
-          "summary" : "포인터를 Dynamic Island 옆에 올리거나 바로 아래에서 위로 이동하면 MacTools 패널을 표시합니다."
+          "summary" : "포인터를 Dynamic Island 위에 올리면 MacTools 패널을 엽니다."
         },
         "pt" : {
           "displayName" : "Painel ao passar no Dynamic Island",
-          "summary" : "Mostre o painel do MacTools ao passar o ponteiro ao lado do Dynamic Island ou movê-lo para cima a partir de baixo dele."
+          "summary" : "Abra o painel do MacTools ao deixar o ponteiro sobre o Dynamic Island."
         },
         "ru" : {
           "displayName" : "Панель при наведении на Dynamic Island",
-          "summary" : "Показывать панель MacTools при наведении курсора рядом с Dynamic Island или движении вверх из-под него."
+          "summary" : "Открывать панель MacTools при наведении курсора на Dynamic Island."
         },
         "tr" : {
           "displayName" : "Dynamic Island Üzerine Gelme Paneli",
-          "summary" : "İmleci Dynamic Island'ın yanına getirdiğinizde veya hemen altından yukarı hareket ettirdiğinizde MacTools panelini gösterin."
+          "summary" : "İmleci Dynamic Island'ın üzerinde tuttuğunuzda MacTools panelini açın."
         },
         "zh-Hans" : {
           "displayName" : "灵动岛悬浮面板",
-          "summary" : "鼠标悬停灵动岛两侧，或从灵动岛正下方往上移动时滑出 MacTools 面板"
+          "summary" : "鼠标悬停在灵动岛上时打开 MacTools 面板"
         },
         "zh-Hant" : {
           "displayName" : "靈動島懸浮面板",
-          "summary" : "滑鼠懸停靈動島兩側，或從靈動島正下方往上移動時滑出 MacTools 面板"
+          "summary" : "滑鼠懸停在靈動島上時打開 MacTools 面板"
         }
       },
-      "minimumHostVersion" : "2.2.0",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "cbb3e76e041d0154c8c3fb836dcafa0fa3b96e1a84819136f81254b199b85c7b",
-        "size" : 117727,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/notch-hover-panel.mactoolsplugin.zip"
+        "sha256" : "8da9308d9ce6c38963facc3b89598858a848fcb0bbd62615239a1623c3556d32",
+        "size" : 122681,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/notch-hover-panel.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -20583,35 +20922,35 @@
           {
             "id" : "primary-use",
             "text" : {
-              "ar" : "أظهر لوحة MacTools عند تمرير المؤشر بجانب Dynamic Island أو التحرك لأعلى من أسفله.",
-              "de" : "MacTools-Bedienfeld einblenden, wenn der Zeiger neben der Dynamic Island schwebt oder von direkt darunter nach oben bewegt wird.",
-              "en" : "Slide out the MacTools panel when the pointer hovers beside the Dynamic Island or moves up from directly below it.",
-              "es" : "Muestra el panel de MacTools al pasar el puntero junto a Dynamic Island o moverlo hacia arriba desde justo debajo.",
-              "fr" : "Affichez le panneau MacTools lorsque le pointeur survole le bord de Dynamic Island ou remonte depuis juste en dessous.",
-              "ja" : "ポインタを Dynamic Island の横に重ねるか、真下から上へ動かすと MacTools パネルを表示します。",
-              "ko" : "포인터를 Dynamic Island 옆에 올리거나 바로 아래에서 위로 이동하면 MacTools 패널을 표시합니다.",
-              "pt" : "Mostre o painel do MacTools ao passar o ponteiro ao lado do Dynamic Island ou movê-lo para cima a partir de baixo dele.",
-              "ru" : "Показывать панель MacTools при наведении курсора рядом с Dynamic Island или движении вверх из-под него.",
-              "tr" : "İmleci Dynamic Island'ın yanına getirdiğinizde veya hemen altından yukarı hareket ettirdiğinizde MacTools panelini gösterin.",
-              "zh-Hans" : "鼠标悬停灵动岛两侧，或从灵动岛正下方往上移动时滑出 MacTools 面板",
-              "zh-Hant" : "滑鼠懸停靈動島兩側，或從靈動島正下方往上移動時滑出 MacTools 面板"
+              "ar" : "افتح لوحة MacTools عند إبقاء المؤشر فوق Dynamic Island.",
+              "de" : "MacTools-Bedienfeld öffnen, wenn der Zeiger auf der Dynamic Island ruht.",
+              "en" : "Open the MacTools panel when the pointer rests over the Dynamic Island.",
+              "es" : "Abre el panel de MacTools al dejar el puntero sobre Dynamic Island.",
+              "fr" : "Ouvrez le panneau MacTools lorsque le pointeur s’arrête sur Dynamic Island.",
+              "ja" : "ポインタを Dynamic Island の上に置くと MacTools パネルを開きます。",
+              "ko" : "포인터를 Dynamic Island 위에 올리면 MacTools 패널을 엽니다.",
+              "pt" : "Abra o painel do MacTools ao deixar o ponteiro sobre o Dynamic Island.",
+              "ru" : "Открывать панель MacTools при наведении курсора на Dynamic Island.",
+              "tr" : "İmleci Dynamic Island'ın üzerinde tuttuğunuzda MacTools panelini açın.",
+              "zh-Hans" : "鼠标悬停在灵动岛上时打开 MacTools 面板",
+              "zh-Hant" : "滑鼠懸停在靈動島上時打開 MacTools 面板"
             }
           }
         ],
         "license" : "GPL-3.0-only",
         "longDescription" : {
-          "ar" : "أظهر لوحة MacTools عند تمرير المؤشر بجانب Dynamic Island أو التحرك لأعلى من أسفله.",
-          "de" : "MacTools-Bedienfeld einblenden, wenn der Zeiger neben der Dynamic Island schwebt oder von direkt darunter nach oben bewegt wird.",
-          "en" : "Slide out the MacTools panel when the pointer hovers beside the Dynamic Island or moves up from directly below it.",
-          "es" : "Muestra el panel de MacTools al pasar el puntero junto a Dynamic Island o moverlo hacia arriba desde justo debajo.",
-          "fr" : "Affichez le panneau MacTools lorsque le pointeur survole le bord de Dynamic Island ou remonte depuis juste en dessous.",
-          "ja" : "ポインタを Dynamic Island の横に重ねるか、真下から上へ動かすと MacTools パネルを表示します。",
-          "ko" : "포인터를 Dynamic Island 옆에 올리거나 바로 아래에서 위로 이동하면 MacTools 패널을 표시합니다.",
-          "pt" : "Mostre o painel do MacTools ao passar o ponteiro ao lado do Dynamic Island ou movê-lo para cima a partir de baixo dele.",
-          "ru" : "Показывать панель MacTools при наведении курсора рядом с Dynamic Island или движении вверх из-под него.",
-          "tr" : "İmleci Dynamic Island'ın yanına getirdiğinizde veya hemen altından yukarı hareket ettirdiğinizde MacTools panelini gösterin.",
-          "zh-Hans" : "鼠标悬停灵动岛两侧，或从灵动岛正下方往上移动时滑出 MacTools 面板",
-          "zh-Hant" : "滑鼠懸停靈動島兩側，或從靈動島正下方往上移動時滑出 MacTools 面板"
+          "ar" : "افتح لوحة MacTools عند إبقاء المؤشر فوق Dynamic Island.",
+          "de" : "MacTools-Bedienfeld öffnen, wenn der Zeiger auf der Dynamic Island ruht.",
+          "en" : "Open the MacTools panel when the pointer rests over the Dynamic Island.",
+          "es" : "Abre el panel de MacTools al dejar el puntero sobre Dynamic Island.",
+          "fr" : "Ouvrez le panneau MacTools lorsque le pointeur s’arrête sur Dynamic Island.",
+          "ja" : "ポインタを Dynamic Island の上に置くと MacTools パネルを開きます。",
+          "ko" : "포인터를 Dynamic Island 위에 올리면 MacTools 패널을 엽니다.",
+          "pt" : "Abra o painel do MacTools ao deixar o ponteiro sobre o Dynamic Island.",
+          "ru" : "Открывать панель MacTools при наведении курсора на Dynamic Island.",
+          "tr" : "İmleci Dynamic Island'ın üzerinde tuttuğunuzda MacTools panelini açın.",
+          "zh-Hans" : "鼠标悬停在灵动岛上时打开 MacTools 面板",
+          "zh-Hant" : "滑鼠懸停在靈動島上時打開 MacTools 面板"
         },
         "publisher" : "MacTools",
         "screenshots" : [
@@ -20654,7 +20993,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -20684,8 +21023,8 @@
 
         ]
       },
-      "summary" : "鼠标悬停灵动岛两侧，或从灵动岛正下方往上移动时滑出 MacTools 面板",
-      "version" : "2.14.1"
+      "summary" : "鼠标悬停在灵动岛上时打开 MacTools 面板",
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -20826,9 +21165,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "b71f3eb9a7f80627d3b42a54b18a528709e84fbbeb574b640123660f97b4f3ce",
+        "sha256" : "aa617a1f8631f8db789e89c83b9d2fd12a46356e0f07f08f456460b4bf54c69b",
         "size" : 692327,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-27/notes.mactoolsplugin.zip"
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/notes.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -20918,7 +21257,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-27",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -20949,7 +21288,7 @@
         ]
       },
       "summary" : "在小巧的窗口中书写纯 Markdown 笔记。",
-      "version" : "1.27.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -21159,9 +21498,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "5168c526100adc58c96d5bd49b6e566affab3f2196b91ddde1218a13f61cc97c",
-        "size" : 155614,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/physical-clean-mode.mactoolsplugin.zip"
+        "sha256" : "c10a51c71758d284f7d73ef29a31f4d66f52b62a9550db126fc2f6a74b721787",
+        "size" : 155621,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/physical-clean-mode.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -21249,7 +21588,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -21310,7 +21649,7 @@
         ]
       },
       "summary" : "屏幕全黑并临时禁用键盘输入",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -21450,9 +21789,9 @@
       },
       "minimumHostVersion" : "2.2.0",
       "package" : {
-        "sha256" : "c025651340398e928faba944ff071213700ffd058297ed0a9f1b10d81c9dd54a",
-        "size" : 301185,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/power-status.mactoolsplugin.zip"
+        "sha256" : "fe2f8280242f4fb1c5e3e168be8b33ed10e8ac9ed087eec005c2a9edfa3fa0d1",
+        "size" : 301190,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/power-status.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -21541,7 +21880,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -21572,7 +21911,7 @@
         ]
       },
       "summary" : "实时查看系统功耗、电池状态和充电信息",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -21790,11 +22129,11 @@
           "summary" : "選擇並退出正在運行的App，或一鍵退出全部"
         }
       },
-      "minimumHostVersion" : "2.0.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "6179e8714161d5a3037492d23c899c6f87e04b331ab4c173cb32a3fb7d960be8",
-        "size" : 145292,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/quit-apps.mactoolsplugin.zip"
+        "sha256" : "453e586a5239a12db426d134daad320eb6f7555582944e5f4113a4cd65ffcef6",
+        "size" : 145353,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/quit-apps.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -21882,7 +22221,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -21913,7 +22252,299 @@
         ]
       },
       "summary" : "选择并退出正在运行的应用，或一键退出全部",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
+    },
+    {
+      "capabilities" : {
+        "panelItems" : [
+          "row"
+        ],
+        "settings" : "form"
+      },
+      "category" : "productivity",
+      "discovery" : {
+        "alternativePluginIDs" : [
+
+        ],
+        "goalCategories" : [
+          "productivity"
+        ],
+        "keywords" : [
+          "quit protection",
+          "command q",
+          "keyboard shortcut"
+        ],
+        "localizedSynonyms" : {
+          "ar" : [
+            "حماية من الإنهاء"
+          ],
+          "de" : [
+            "Beenden-Schutz"
+          ],
+          "en" : [
+            "Quit Protection"
+          ],
+          "es" : [
+            "Protección al salir"
+          ],
+          "fr" : [
+            "Protection à la fermeture"
+          ],
+          "ja" : [
+            "終了保護"
+          ],
+          "ko" : [
+            "종료 보호"
+          ],
+          "pt" : [
+            "Proteção ao sair"
+          ],
+          "ru" : [
+            "Защита от выхода"
+          ],
+          "tr" : [
+            "Çıkış Koruması"
+          ],
+          "zh-Hans" : [
+            "退出保护"
+          ],
+          "zh-Hant" : [
+            "結束保護"
+          ]
+        },
+        "relatedPluginIDs" : [
+
+        ],
+        "useCases" : [
+          {
+            "id" : "primary-use",
+            "title" : {
+              "ar" : "حماية من الإنهاء",
+              "de" : "Beenden-Schutz",
+              "en" : "Quit Protection",
+              "es" : "Protección al salir",
+              "fr" : "Protection à la fermeture",
+              "ja" : "終了保護",
+              "ko" : "종료 보호",
+              "pt" : "Proteção ao sair",
+              "ru" : "Защита от выхода",
+              "tr" : "Çıkış Koruması",
+              "zh-Hans" : "退出保护",
+              "zh-Hant" : "結束保護"
+            }
+          }
+        ]
+      },
+      "displayName" : "退出保护",
+      "id" : "quit-protection",
+      "localizedMetadata" : {
+        "ar" : {
+          "displayName" : "حماية من الإنهاء",
+          "summary" : "امنع إنهاء التطبيقات بالخطأ باستخدام اختصار للتأكيد."
+        },
+        "de" : {
+          "displayName" : "Beenden-Schutz",
+          "summary" : "Verhindere versehentliches Beenden mit einem Bestätigungskurzbefehl."
+        },
+        "en" : {
+          "displayName" : "Quit Protection",
+          "summary" : "Prevent accidental quits with a confirmation shortcut."
+        },
+        "es" : {
+          "displayName" : "Protección al salir",
+          "summary" : "Evita salir por error con un atajo de confirmación."
+        },
+        "fr" : {
+          "displayName" : "Protection à la fermeture",
+          "summary" : "Évitez de quitter par erreur avec un raccourci de confirmation."
+        },
+        "ja" : {
+          "displayName" : "終了保護",
+          "summary" : "確認用ショートカットで誤ってアプリを終了するのを防ぎます。"
+        },
+        "ko" : {
+          "displayName" : "종료 보호",
+          "summary" : "확인 단축키로 앱이 실수로 종료되는 것을 방지합니다."
+        },
+        "pt" : {
+          "displayName" : "Proteção ao sair",
+          "summary" : "Evite encerrar apps por engano com um atalho de confirmação."
+        },
+        "ru" : {
+          "displayName" : "Защита от выхода",
+          "summary" : "Предотвращайте случайный выход из приложений с помощью сочетания для подтверждения."
+        },
+        "tr" : {
+          "displayName" : "Çıkış Koruması",
+          "summary" : "Onay kısayoluyla uygulamadan yanlışlıkla çıkmayı önleyin."
+        },
+        "zh-Hans" : {
+          "displayName" : "退出保护",
+          "summary" : "确认快捷键后再退出应用，防止误操作。"
+        },
+        "zh-Hant" : {
+          "displayName" : "結束保護",
+          "summary" : "確認快速鍵後再結束 App，避免誤操作。"
+        }
+      },
+      "minimumHostVersion" : "2.2.5",
+      "package" : {
+        "sha256" : "0ca0f3ec94547d5bae82d4a753e407d6d40834861229294f2e2862201e46ad67",
+        "size" : 239786,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/quit-protection.mactoolsplugin.zip"
+      },
+      "permissions" : [
+        "accessibility",
+        "inputMonitoring"
+      ],
+      "pluginKitVersion" : 7,
+      "preferencesBackup" : {
+        "exclusions" : [
+          "permissions",
+          "local-activation",
+          "local-policy"
+        ],
+        "status" : "partial"
+      },
+      "presentation" : {
+        "documentationURL" : "https://github.com/mactools-app/MacTools/issues/527",
+        "examples" : [
+          {
+            "id" : "primary-use",
+            "text" : {
+              "ar" : "امنع إنهاء التطبيقات بالخطأ باستخدام اختصار للتأكيد.",
+              "de" : "Verhindere versehentliches Beenden mit einem Bestätigungskurzbefehl.",
+              "en" : "Prevent accidental quits with a confirmation shortcut.",
+              "es" : "Evita salir por error con un atajo de confirmación.",
+              "fr" : "Évitez de quitter par erreur avec un raccourci de confirmation.",
+              "ja" : "確認用ショートカットで誤ってアプリを終了するのを防ぎます。",
+              "ko" : "확인 단축키로 앱이 실수로 종료되는 것을 방지합니다.",
+              "pt" : "Evite encerrar apps por engano com um atalho de confirmação.",
+              "ru" : "Предотвращайте случайный выход из приложений с помощью сочетания для подтверждения.",
+              "tr" : "Onay kısayoluyla uygulamadan yanlışlıkla çıkmayı önleyin.",
+              "zh-Hans" : "确认快捷键后再退出应用，防止误操作。",
+              "zh-Hant" : "確認快速鍵後再結束 App，避免誤操作。"
+            }
+          }
+        ],
+        "license" : "GPL-3.0-only",
+        "longDescription" : {
+          "ar" : "امنع إنهاء التطبيقات بالخطأ باستخدام اختصار للتأكيد.",
+          "de" : "Verhindere versehentliches Beenden mit einem Bestätigungskurzbefehl.",
+          "en" : "Prevent accidental quits with a confirmation shortcut.",
+          "es" : "Evita salir por error con un atajo de confirmación.",
+          "fr" : "Évitez de quitter par erreur avec un raccourci de confirmation.",
+          "ja" : "確認用ショートカットで誤ってアプリを終了するのを防ぎます。",
+          "ko" : "확인 단축키로 앱이 실수로 종료되는 것을 방지합니다.",
+          "pt" : "Evite encerrar apps por engano com um atalho de confirmação.",
+          "ru" : "Предотвращайте случайный выход из приложений с помощью сочетания для подтверждения.",
+          "tr" : "Onay kısayoluyla uygulamadan yanlışlıkla çıkmayı önleyin.",
+          "zh-Hans" : "确认快捷键后再退出应用，防止误操作。",
+          "zh-Hant" : "確認快速鍵後再結束 App，避免誤操作。"
+        },
+        "publisher" : "MacTools",
+        "screenshots" : [
+
+        ],
+        "supportURL" : "https://github.com/mactools-app/MacTools/issues"
+      },
+      "privacy" : {
+        "allowsUserConfiguredDomains" : false,
+        "dataObserved" : [
+          "input-events"
+        ],
+        "dataPersisted" : [
+          "plugin-configuration"
+        ],
+        "diagnosticExportsContainUserData" : false,
+        "networkDomains" : [
+
+        ],
+        "networkUse" : "none",
+        "processesSensitiveUserContent" : false,
+        "retention" : {
+          "policy" : "user-controlled"
+        },
+        "telemetry" : "none"
+      },
+      "relationships" : {
+        "includedPackIDs" : [
+
+        ],
+        "relatedPluginIDs" : [
+
+        ],
+        "suggestedRecipeIDs" : [
+
+        ],
+        "supersedesPluginIDs" : [
+
+        ]
+      },
+      "releaseChannel" : null,
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
+      "requirements" : {
+        "applications" : [
+
+        ],
+        "architectures" : [
+          "arm64",
+          "x86_64"
+        ],
+        "executables" : [
+
+        ],
+        "hardware" : [
+
+        ],
+        "minimumMacOSVersion" : "14.0",
+        "permissionIDs" : [
+          "accessibility",
+          "inputMonitoring"
+        ],
+        "requiresRelaunch" : false,
+        "setupComplexity" : "guided"
+      },
+      "setup" : {
+        "optionalSurfaces" : [
+
+        ],
+        "steps" : [
+          {
+            "description" : {
+              "ar" : "قبل استخدام هذه الإضافة، راجع المتطلبات التالية واستوفها: إذن تسهيلات الاستخدام، إذن مراقبة الإدخال.",
+              "de" : "Prüfe und erfülle vor der Verwendung dieses Plugins folgende Anforderungen: Bedienungshilfen-Berechtigung, Eingabeüberwachung-Berechtigung.",
+              "en" : "Before using this plugin, review and satisfy these requirements: Accessibility permission, Input Monitoring permission.",
+              "es" : "Antes de usar este plugin, revisa y cumple estos requisitos: permiso de Accesibilidad, permiso de Monitorización de entrada.",
+              "fr" : "Avant d’utiliser ce module, vérifiez et remplissez les conditions suivantes : autorisation Accessibilité, autorisation Surveillance de l’entrée.",
+              "ja" : "このプラグインを使用する前に、次の要件を確認して満たしてください：アクセシビリティ権限、入力監視権限。",
+              "ko" : "이 플러그인을 사용하기 전에 다음 요구 사항을 확인하고 충족하세요: 손쉬운 사용 권한, 입력 모니터링 권한.",
+              "pt" : "Antes de usar este plugin, revise e cumpra estes requisitos: permissão de Acessibilidade, permissão de Monitoramento de Entrada.",
+              "ru" : "Перед использованием плагина проверьте и выполните следующие требования: доступ к Универсальному доступу, доступ к Мониторингу ввода.",
+              "tr" : "Bu eklentiyi kullanmadan önce şu gereksinimleri gözden geçirin ve karşılayın: Erişilebilirlik izni, Giriş İzleme izni.",
+              "zh-Hans" : "使用此插件前，请检查并满足以下要求：辅助功能权限、输入监控权限。",
+              "zh-Hant" : "使用此外掛程式前，請檢查並滿足以下要求：輔助使用權限、輸入監控權限。"
+            },
+            "id" : "review-requirements",
+            "title" : {
+              "ar" : "إعداد حماية من الإنهاء",
+              "de" : "Beenden-Schutz einrichten",
+              "en" : "Set Up Quit Protection",
+              "es" : "Configurar Protección al salir",
+              "fr" : "Configurer Protection à la fermeture",
+              "ja" : "終了保護を設定",
+              "ko" : "종료 보호 설정",
+              "pt" : "Configurar Proteção ao sair",
+              "ru" : "Настройка «Защита от выхода»",
+              "tr" : "Çıkış Koruması Kurulumu",
+              "zh-Hans" : "设置退出保护",
+              "zh-Hant" : "設定結束保護"
+            }
+          }
+        ]
+      },
+      "summary" : "确认快捷键后再退出应用，防止误操作。",
+      "version" : "1.28.1"
     },
     {
       "capabilities" : {
@@ -22141,9 +22772,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "f862bb15b97fe248af6ec2cd520a7f6cb35767d28b3c3326dd8c2541c83b05ca",
-        "size" : 191931,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/right-click.mactoolsplugin.zip"
+        "sha256" : "c73c78eeccf74a9c17e46dc32d6d655c9ced51a73d4c68515d506a6c915dfb56",
+        "size" : 191937,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/right-click.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -22232,7 +22863,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -22293,7 +22924,7 @@
         ]
       },
       "summary" : "为 Finder 右键菜单添加新建文件夹和路径复制",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -22532,9 +23163,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "58de846b0630d565ad92463c053e21b757d0a28172ca2938235dc4b1e6272396",
-        "size" : 369968,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/saved-scripts.mactoolsplugin.zip"
+        "sha256" : "f4ad45aa57bff3519f803b3797a2ecc22dd53eef0af858abe5eed88f56ad1e39",
+        "size" : 369969,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/saved-scripts.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -22627,7 +23258,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -22658,7 +23289,7 @@
         ]
       },
       "summary" : "保存并运行 AppleScript 和 Shell 脚本。",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -23091,9 +23722,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "fbc31e28cefc0caa513d87e0172f9fef25765f96313bf4d37016605586463205",
-        "size" : 1285669,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-26/screenshot.mactoolsplugin.zip"
+        "sha256" : "49189c95cfd00960da63966bf05a4ecaad5a0121d3fe1ebe69dabbbdf264e28d",
+        "size" : 1286945,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/screenshot.mactoolsplugin.zip"
       },
       "permissions" : [
         "screen-recording"
@@ -23219,7 +23850,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-26",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -23284,7 +23915,7 @@
         }
       },
       "summary" : "区域和窗口截图、标注、文字与二维码识别、贴图、滚动截图和录屏。",
-      "version" : "1.26.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -23648,9 +24279,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "0b7338e00a4b35d95862f1f24e1adec6bf5e8a684b55f2923c12c867c515b999",
-        "size" : 335358,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/sidecar.mactoolsplugin.zip"
+        "sha256" : "a76bb40cee0a2cb4ac9fa394139427215a324967233f3001ee2a11ac3345d582",
+        "size" : 335367,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/sidecar.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -23738,7 +24369,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -23799,7 +24430,7 @@
         ]
       },
       "summary" : "连接附近可用的 Sidecar 显示器作为扩展显示器",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -24004,9 +24635,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "d1b8e4de63005981628fd77fe5b931531b4b8000624434e619ddae257e81df31",
-        "size" : 150683,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/siri.mactoolsplugin.zip"
+        "sha256" : "d7cb0605b2d70e4a56124430b70e74bda083d59a51ccc8a3c258aa2036cb80fa",
+        "size" : 150686,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/siri.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -24095,7 +24726,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
           {
@@ -24129,7 +24760,7 @@
         ]
       },
       "summary" : "从命令面板向 Siri 发送消息",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -24420,9 +25051,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "fb78ed2f29d9ca94bc63222c84306787bb099a01258b33567fe1b383cfc59d1c",
-        "size" : 80094,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/stage-manager.mactoolsplugin.zip"
+        "sha256" : "2e006fef9a78e6c124da0f08882887d4cfec7f74259baf96c4cce80584513b3d",
+        "size" : 80096,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/stage-manager.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -24510,7 +25141,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -24541,7 +25172,7 @@
         ]
       },
       "summary" : "开启台前调度，集中显示当前窗口并把其他窗口收纳到侧边",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -24777,9 +25408,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "c6a72534d0105ee37a335412a43d0540d08d93f58b96c9527d68eb133c6e5779",
-        "size" : 360087,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/system-data.mactoolsplugin.zip"
+        "sha256" : "142c23953f03fb613bb3576aa26034b23cd9d26fe5885dc7f1bf5190f4c831a8",
+        "size" : 360083,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/system-data.mactoolsplugin.zip"
       },
       "permissions" : [
         "full-disk-access"
@@ -24869,7 +25500,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -24900,7 +25531,7 @@
         ]
       },
       "summary" : "分类汇总 macOS 系统数据的真实占用，在 Finder 中快速定位",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -25189,9 +25820,9 @@
       },
       "minimumHostVersion" : "2.2.0",
       "package" : {
-        "sha256" : "af5d10e27a605fecc44b49d56f2eb01fc8645824c721298204db9926478a6868",
-        "size" : 80757,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/system-mute.mactoolsplugin.zip"
+        "sha256" : "31c5c1bcb0b64c0a7b5aefa6e40bcf186e024e837e1a8b281032b48db1423752",
+        "size" : 80766,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/system-mute.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -25280,7 +25911,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -25311,7 +25942,7 @@
         ]
       },
       "summary" : "快速静音或恢复系统音频输出",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -25686,9 +26317,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "d91fa3fc7f683d0b2dbfeb32597fc0d05ba0c3e4fb52f8770aae7f6795eca6ab",
-        "size" : 95146,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/system-power.mactoolsplugin.zip"
+        "sha256" : "f4c3b87d6881106a16560cb14341f9e1734957adf26d6e2411597e6b0df205e0",
+        "size" : 95147,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/system-power.mactoolsplugin.zip"
       },
       "permissions" : [
         "automation"
@@ -25779,7 +26410,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -25810,7 +26441,7 @@
         ]
       },
       "summary" : "让 Mac 睡眠、退出登录、重新启动或关机",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -26061,9 +26692,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "9dbfa3b6a7eb62acf16adf5aaf51206ffa7180fa51d2ca7d1a0052c325b6ee04",
-        "size" : 327811,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/system-soft-restart.mactoolsplugin.zip"
+        "sha256" : "99b0cdd70af27355056e24616decf81cd3e2941a439f9a378b8375aa55311776",
+        "size" : 327818,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/system-soft-restart.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -26151,7 +26782,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -26182,7 +26813,7 @@
         ]
       },
       "summary" : "重启 macOS 用户服务，尝试恢复常见运行时异常",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -26490,11 +27121,11 @@
           "summary" : "實時查看系統狀態"
         }
       },
-      "minimumHostVersion" : "2.2.0",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "b4757543fb10ebe75652da63544b9f357cff0d858ec9cd0d3744d75515572f06",
-        "size" : 893659,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/system-status.mactoolsplugin.zip"
+        "sha256" : "e5647473f5c828767b837472fbc25400e3486f901b1c07c957419c4af49a6845",
+        "size" : 894027,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/system-status.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -26597,7 +27228,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -26628,7 +27259,7 @@
         ]
       },
       "summary" : "实时查看系统状态",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -26818,11 +27449,11 @@
           "summary" : "將自訂觸控板手勢對應為 MacTools 操作、快速鍵或中鍵點按"
         }
       },
-      "minimumHostVersion" : "2.1.0",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "6c156983220f18ec4d6dfd67464681506a132f7e6cf42d1c3d166242a9fad8a1",
-        "size" : 852044,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/trackpad-gestures.mactoolsplugin.zip"
+        "sha256" : "15d7e09ca1542ede6b80cc778982c07a2f44b43851f6b5d71c2bf9b0187e3b44",
+        "size" : 852403,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/trackpad-gestures.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility",
@@ -26911,7 +27542,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -26973,7 +27604,7 @@
         ]
       },
       "summary" : "将自定义触控板手势映射为 MacTools 操作、快捷键或中键点击",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -27112,9 +27743,9 @@
       },
       "minimumHostVersion" : "2.1.0",
       "package" : {
-        "sha256" : "792bb24828a9ffb611b4f1b3fb75057788f835ab7c0320700ac522f793e99040",
-        "size" : 256784,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/trackpad-scale.mactoolsplugin.zip"
+        "sha256" : "57b1a185289d13da61b59340ad508ef77b1e495fd384f297c23d04a50d960505",
+        "size" : 256787,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/trackpad-scale.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -27202,7 +27833,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -27263,7 +27894,7 @@
         ]
       },
       "summary" : "用内置 Force Touch 触控板估算小物件重量（实验性）",
-      "version" : "1.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -27579,9 +28210,9 @@
       },
       "minimumHostVersion" : "2.2.0",
       "package" : {
-        "sha256" : "16772a825097f327879a85eab8437bc0024db10b31f1346d38f7d05f59bd7abd",
+        "sha256" : "35638d22d611f7e7a761523ae4bc4c70424fa7dce334ec845f1e31bc30711b83",
         "size" : 529228,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/translator.mactoolsplugin.zip"
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/translator.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility",
@@ -27676,7 +28307,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -27739,435 +28370,7 @@
         ]
       },
       "summary" : "划词与截图快捷键翻译",
-      "version" : "1.14.1"
-    },
-    {
-      "actions" : {
-        "providers" : [
-          {
-            "dynamicTemplates" : [
-
-            ],
-            "id" : "voice-control",
-            "kind" : "static",
-            "staticActions" : [
-              {
-                "automaticEligible" : false,
-                "description" : {
-                  "ar" : "ستتوفر المكونات الإضافية الجديدة تلقائيًا في المحادثات اللاحقة. تحتفظ المكونات المحظورة وهذه المحادثة بإعدادات الوصول الحالية.",
-                  "de" : "Neue Plugins werden in künftigen Gesprächen automatisch verfügbar. Gesperrte Plugins und dieses Gespräch behalten ihre bisherigen Zugriffsrechte.",
-                  "en" : "New plugins will be available automatically in future conversations. Blocked plugins and this conversation keep their current access.",
-                  "es" : "Los nuevos plugins estarán disponibles automáticamente en futuras conversaciones. Los plugins bloqueados y esta conversación conservarán su acceso actual.",
-                  "fr" : "Les nouveaux modules seront disponibles automatiquement lors des prochaines conversations. Les modules bloqués et cette conversation conservent leurs accès actuels.",
-                  "ja" : "新しいプラグインは今後の会話で自動的に利用可能になります。拒否したプラグインと現在の会話のアクセス権は変わりません。",
-                  "ko" : "이후 대화에서 새 플러그인이 자동으로 허용됩니다. 차단된 플러그인과 현재 대화의 접근 권한은 유지됩니다.",
-                  "pt" : "Novos plugins ficarão disponíveis automaticamente nas próximas conversas. Os plugins bloqueados e esta conversa mantêm o acesso atual.",
-                  "ru" : "Новые плагины будут доступны автоматически в будущих разговорах. Доступ заблокированных плагинов и текущего разговора не изменится.",
-                  "tr" : "Yeni eklentiler sonraki konuşmalarda otomatik olarak kullanılabilir. Engellenen eklentilerin ve bu konuşmanın erişimi değişmez.",
-                  "zh-Hans" : "新插件将在后续对话中自动可用，已禁止的插件和当前对话不受影响。",
-                  "zh-Hant" : "新外掛將在後續對話中自動可用，已禁止的外掛與目前對話不受影響。"
-                },
-                "externalInvocation" : "unavailable",
-                "id" : "automatic-plugin-access-on",
-                "keywords" : [
-                  "new plugins",
-                  "automatic access",
-                  "automatically allow",
-                  "future plugin permissions"
-                ],
-                "parameters" : [
-
-                ],
-                "permissionIDs" : [
-
-                ],
-                "risk" : "confirmationRequired",
-                "surfaces" : [
-                  "unified-search",
-                  "global-shortcut",
-                  "action-grid",
-                  "manual"
-                ],
-                "systemImage" : "checkmark.shield",
-                "title" : {
-                  "ar" : "السماح تلقائيًا بالمكونات الإضافية المثبّتة حديثًا",
-                  "de" : "Neu installierte Plugins automatisch zulassen",
-                  "en" : "Automatically allow newly installed plugins",
-                  "es" : "Permitir automáticamente los plugins recién instalados",
-                  "fr" : "Autoriser automatiquement les nouveaux modules installés",
-                  "ja" : "新しくインストールしたプラグインを自動的に許可",
-                  "ko" : "새로 설치한 플러그인 자동 허용",
-                  "pt" : "Permitir automaticamente os plugins recém-instalados",
-                  "ru" : "Автоматически разрешать новые плагины",
-                  "tr" : "Yeni yüklenen eklentilere otomatik izin ver",
-                  "zh-Hans" : "自动允许新安装的插件",
-                  "zh-Hant" : "自動允許新安裝的外掛"
-                }
-              },
-              {
-                "automaticEligible" : false,
-                "description" : {
-                  "ar" : "تتطلب المكونات الإضافية الجديدة موافقة يدوية. تحتفظ الاختيارات الحالية والمحادثة الجارية بإعدادات الوصول.",
-                  "de" : "Neue Plugins müssen manuell zugelassen werden. Die aktuelle Auswahl und das laufende Gespräch behalten ihre Zugriffsrechte.",
-                  "en" : "New plugins require manual approval. Current selections and the ongoing conversation keep their access.",
-                  "es" : "Los nuevos plugins requieren aprobación manual. Las selecciones actuales y la conversación en curso conservan su acceso.",
-                  "fr" : "Les nouveaux modules doivent être autorisés manuellement. La sélection actuelle et la conversation en cours conservent leurs accès.",
-                  "ja" : "新しいプラグインは手動で許可してください。現在の選択と進行中の会話のアクセス権は変わりません。",
-                  "ko" : "새 플러그인은 수동으로 허용해야 합니다. 현재 선택과 진행 중인 대화의 접근 권한은 유지됩니다.",
-                  "pt" : "Novos plugins exigem aprovação manual. As seleções atuais e a conversa em curso mantêm o acesso.",
-                  "ru" : "Новые плагины нужно разрешать вручную. Доступ текущего выбора и текущего разговора не изменится.",
-                  "tr" : "Yeni eklentiler için elle onay gerekir. Mevcut seçimlerin ve devam eden konuşmanın erişimi değişmez.",
-                  "zh-Hans" : "新插件需手动允许，当前选择和正在进行的对话不受影响。",
-                  "zh-Hant" : "新外掛需手動允許，目前選擇與正在進行的對話不受影響。"
-                },
-                "externalInvocation" : "unavailable",
-                "id" : "automatic-plugin-access-off",
-                "keywords" : [
-                  "new plugins",
-                  "automatic access",
-                  "automatically allow",
-                  "future plugin permissions"
-                ],
-                "parameters" : [
-
-                ],
-                "permissionIDs" : [
-
-                ],
-                "risk" : "safe",
-                "surfaces" : [
-                  "unified-search",
-                  "global-shortcut",
-                  "action-grid",
-                  "manual"
-                ],
-                "systemImage" : "checkmark.shield",
-                "title" : {
-                  "ar" : "إيقاف السماح التلقائي بالمكونات الإضافية الجديدة",
-                  "de" : "Neue Plugins nicht mehr automatisch zulassen",
-                  "en" : "Stop automatically allowing new plugins",
-                  "es" : "Dejar de permitir automáticamente los nuevos plugins",
-                  "fr" : "Ne plus autoriser automatiquement les nouveaux modules",
-                  "ja" : "新しいプラグインの自動許可を停止",
-                  "ko" : "새 플러그인 자동 허용 중지",
-                  "pt" : "Deixar de permitir novos plugins automaticamente",
-                  "ru" : "Не разрешать новые плагины автоматически",
-                  "tr" : "Yeni eklentilere otomatik izin vermeyi durdur",
-                  "zh-Hans" : "停止自动允许新安装的插件",
-                  "zh-Hant" : "停止自動允許新安裝的外掛"
-                }
-              }
-            ]
-          }
-        ]
-      },
-      "capabilities" : {
-        "panelItems" : [
-          "row"
-        ],
-        "settings" : "form"
-      },
-      "category" : "productivity",
-      "discovery" : {
-        "alternativePluginIDs" : [
-
-        ],
-        "goalCategories" : [
-          "productivity"
-        ],
-        "keywords" : [
-          "voice",
-          "brightness",
-          "OpenAI",
-          "assistant",
-          "voice assistant"
-        ],
-        "localizedSynonyms" : {
-          "ar" : [
-            "المساعد الصوتي",
-            "التحكم الصوتي"
-          ],
-          "de" : [
-            "Sprachassistent",
-            "Sprachsteuerung"
-          ],
-          "en" : [
-            "Voice Assistant",
-            "Voice Control"
-          ],
-          "es" : [
-            "Asistente de voz",
-            "Control por voz"
-          ],
-          "fr" : [
-            "Assistant vocal",
-            "Commande vocale"
-          ],
-          "ja" : [
-            "音声アシスタント",
-            "音声コントロール"
-          ],
-          "ko" : [
-            "음성 도우미",
-            "음성 제어"
-          ],
-          "pt" : [
-            "Assistente de voz",
-            "Controle por voz"
-          ],
-          "ru" : [
-            "Голосовой помощник",
-            "Голосовое управление"
-          ],
-          "tr" : [
-            "Sesli Asistan",
-            "Sesle kontrol"
-          ],
-          "zh-Hans" : [
-            "语音助手",
-            "语音控制"
-          ],
-          "zh-Hant" : [
-            "語音助手",
-            "語音控制"
-          ]
-        },
-        "relatedPluginIDs" : [
-          "display-brightness"
-        ],
-        "useCases" : [
-          {
-            "id" : "primary-use",
-            "title" : {
-              "ar" : "المساعد الصوتي",
-              "de" : "Sprachassistent",
-              "en" : "Voice Assistant",
-              "es" : "Asistente de voz",
-              "fr" : "Assistant vocal",
-              "ja" : "音声アシスタント",
-              "ko" : "음성 도우미",
-              "pt" : "Assistente de voz",
-              "ru" : "Голосовой помощник",
-              "tr" : "Sesli Asistan",
-              "zh-Hans" : "语音助手",
-              "zh-Hant" : "語音助手"
-            }
-          }
-        ]
-      },
-      "displayName" : "语音助手",
-      "id" : "voice-control",
-      "localizedMetadata" : {
-        "ar" : {
-          "displayName" : "المساعد الصوتي",
-          "summary" : "تحكّم في ميزات MacTools المفعّلة بالمحادثة الصوتية"
-        },
-        "de" : {
-          "displayName" : "Sprachassistent",
-          "summary" : "Aktivierte MacTools-Funktionen per Sprachgespräch steuern"
-        },
-        "en" : {
-          "displayName" : "Voice Assistant",
-          "summary" : "Control enabled MacTools features through voice conversation"
-        },
-        "es" : {
-          "displayName" : "Asistente de voz",
-          "summary" : "Controla las funciones activadas de MacTools con la voz"
-        },
-        "fr" : {
-          "displayName" : "Assistant vocal",
-          "summary" : "Contrôlez les fonctions MacTools activées par la voix"
-        },
-        "ja" : {
-          "displayName" : "音声アシスタント",
-          "summary" : "音声会話で有効なMacTools機能を操作"
-        },
-        "ko" : {
-          "displayName" : "음성 도우미",
-          "summary" : "음성 대화로 활성화된 MacTools 기능 제어"
-        },
-        "pt" : {
-          "displayName" : "Assistente de voz",
-          "summary" : "Controle as funções ativas do MacTools por voz"
-        },
-        "ru" : {
-          "displayName" : "Голосовой помощник",
-          "summary" : "Управляйте включёнными функциями MacTools голосом"
-        },
-        "tr" : {
-          "displayName" : "Sesli Asistan",
-          "summary" : "Etkin MacTools özelliklerini sesli sohbetle kontrol edin"
-        },
-        "zh-Hans" : {
-          "displayName" : "语音助手",
-          "summary" : "通过语音对话控制已启用的 MacTools 功能"
-        },
-        "zh-Hant" : {
-          "displayName" : "語音助手",
-          "summary" : "透過語音對話控制已啟用的 MacTools 功能"
-        }
-      },
-      "minimumHostVersion" : "2.2.0",
-      "package" : {
-        "sha256" : "4820d6c23b1ce97918da48b549e81574f684cf8aeb332160082ccc5690e2cadc",
-        "size" : 1322079,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/voice-control.mactoolsplugin.zip"
-      },
-      "permissions" : [
-        "microphone"
-      ],
-      "pluginKitVersion" : 7,
-      "preferencesBackup" : {
-        "exclusions" : [
-          "credentials",
-          "permissions",
-          "history",
-          "private-content"
-        ],
-        "status" : "partial"
-      },
-      "presentation" : {
-        "documentationURL" : "https://github.com/mactools-app/MacTools/blob/main/docs/plugins/voice-control.md",
-        "examples" : [
-          {
-            "id" : "primary-use",
-            "text" : {
-              "ar" : "تحكّم في ميزات MacTools المفعّلة بالمحادثة الصوتية",
-              "de" : "Aktivierte MacTools-Funktionen per Sprachgespräch steuern",
-              "en" : "Control enabled MacTools features through voice conversation",
-              "es" : "Controla las funciones activadas de MacTools con la voz",
-              "fr" : "Contrôlez les fonctions MacTools activées par la voix",
-              "ja" : "音声会話で有効なMacTools機能を操作",
-              "ko" : "음성 대화로 활성화된 MacTools 기능 제어",
-              "pt" : "Controle as funções ativas do MacTools por voz",
-              "ru" : "Управляйте включёнными функциями MacTools голосом",
-              "tr" : "Etkin MacTools özelliklerini sesli sohbetle kontrol edin",
-              "zh-Hans" : "通过语音对话控制已启用的 MacTools 功能",
-              "zh-Hant" : "透過語音對話控制已啟用的 MacTools 功能"
-            }
-          }
-        ],
-        "license" : "GPL-3.0-only",
-        "longDescription" : {
-          "ar" : "تحكّم في ميزات MacTools المفعّلة بالمحادثة الصوتية",
-          "de" : "Aktivierte MacTools-Funktionen per Sprachgespräch steuern",
-          "en" : "Control enabled MacTools features through voice conversation",
-          "es" : "Controla las funciones activadas de MacTools con la voz",
-          "fr" : "Contrôlez les fonctions MacTools activées par la voix",
-          "ja" : "音声会話で有効なMacTools機能を操作",
-          "ko" : "음성 대화로 활성화된 MacTools 기능 제어",
-          "pt" : "Controle as funções ativas do MacTools por voz",
-          "ru" : "Управляйте включёнными функциями MacTools голосом",
-          "tr" : "Etkin MacTools özelliklerini sesli sohbetle kontrol edin",
-          "zh-Hans" : "通过语音对话控制已启用的 MacTools 功能",
-          "zh-Hant" : "透過語音對話控制已啟用的 MacTools 功能"
-        },
-        "publisher" : "MacTools",
-        "screenshots" : [
-
-        ],
-        "supportURL" : "https://github.com/mactools-app/MacTools/issues"
-      },
-      "privacy" : {
-        "allowsUserConfiguredDomains" : false,
-        "dataObserved" : [
-          "microphone-audio",
-          "conversation-transcript",
-          "plugin-command-metadata",
-          "requested-plugin-state"
-        ],
-        "dataPersisted" : [
-          "api-key-in-local-keychain",
-          "excluded-plugin-ids"
-        ],
-        "diagnosticExportsContainUserData" : false,
-        "networkDomains" : [
-          "api.openai.com"
-        ],
-        "networkUse" : "required",
-        "processesSensitiveUserContent" : true,
-        "retention" : {
-          "policy" : "user-controlled"
-        },
-        "telemetry" : "none"
-      },
-      "relationships" : {
-        "includedPackIDs" : [
-
-        ],
-        "relatedPluginIDs" : [
-          "display-brightness"
-        ],
-        "suggestedRecipeIDs" : [
-
-        ],
-        "supersedesPluginIDs" : [
-
-        ]
-      },
-      "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
-      "requirements" : {
-        "applications" : [
-
-        ],
-        "architectures" : [
-          "arm64",
-          "x86_64"
-        ],
-        "executables" : [
-
-        ],
-        "hardware" : [
-
-        ],
-        "minimumMacOSVersion" : "14.0",
-        "permissionIDs" : [
-          "microphone"
-        ],
-        "requiresRelaunch" : false,
-        "setupComplexity" : "simple"
-      },
-      "setup" : {
-        "optionalSurfaces" : [
-
-        ],
-        "steps" : [
-          {
-            "description" : {
-              "ar" : "تُحاسب المكالمات على حساب OpenAI الخاص بك. تُحفظ المفاتيح في سلسلة مفاتيح هذا الـMac فقط، ولا تُضمّن في التطبيق أو الشفرة المصدرية.",
-              "de" : "Abrechnung über dein OpenAI-Konto. Schlüssel bleiben im Schlüsselbund dieses Macs und werden weder mit der App noch dem Quellcode verteilt.",
-              "en" : "Usage is billed to your own OpenAI account. Keys saved here stay in this Mac’s Keychain and are not included in the app or source code.",
-              "es" : "El uso se factura a tu cuenta de OpenAI. Las claves solo se guardan en el Llavero de este Mac y no se incluyen en la app ni en el código.",
-              "fr" : "L’utilisation est facturée à votre compte OpenAI. Les clés restent dans le trousseau de ce Mac et ne sont incluses ni dans l’app ni dans le code source.",
-              "ja" : "料金は自分のOpenAIアカウントに請求されます。キーはこのMacのキーチェーンにのみ保存され、アプリやソースコードには含まれません。",
-              "ko" : "사용 요금은 본인의 OpenAI 계정에 청구됩니다. 키는 이 Mac의 키체인에만 저장되며 앱이나 소스 코드에 포함되지 않습니다.",
-              "pt" : "A utilização é cobrada à sua conta OpenAI. As chaves ficam apenas nas Chaves deste Mac e não são incluídas na aplicação nem no código-fonte.",
-              "ru" : "Использование оплачивается с вашего аккаунта OpenAI. Ключи хранятся только в Связке ключей этого Mac и не входят в приложение или исходный код.",
-              "tr" : "Kullanım kendi OpenAI hesabınıza faturalandırılır. Anahtarlar yalnızca bu Mac’in Anahtar Zinciri’nde saklanır; uygulamaya veya kaynak koda eklenmez.",
-              "zh-Hans" : "使用你自己的 OpenAI 账户计费。在这里保存的密钥仅存于本机钥匙串，不会包含在 App 或开源代码中。",
-              "zh-Hant" : "使用你自己的 OpenAI 帳號計費。在這裡儲存的金鑰僅存於本機鑰匙圈，不會包含在 App 或開放原始碼中。"
-            },
-            "id" : "configure-credentials",
-            "title" : {
-              "ar" : "مفتاح OpenAI API الخاص بك",
-              "de" : "Dein OpenAI-API-Schlüssel",
-              "en" : "Your OpenAI API key",
-              "es" : "Tu clave de API de OpenAI",
-              "fr" : "Votre clé API OpenAI",
-              "ja" : "自分のOpenAI APIキー",
-              "ko" : "내 OpenAI API 키",
-              "pt" : "A sua chave API OpenAI",
-              "ru" : "Ваш ключ API OpenAI",
-              "tr" : "OpenAI API anahtarınız",
-              "zh-Hans" : "你的 OpenAI API 密钥",
-              "zh-Hant" : "你的 OpenAI API 金鑰"
-            }
-          }
-        ]
-      },
-      "summary" : "通过语音对话控制已启用的 MacTools 功能",
-      "version" : "0.14.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -30858,9 +31061,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "a09316e897cb3cc12823fdd8d57fd5de2f86e573e41bd4e4d3619cb76d7aaa69",
-        "size" : 606653,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/window-layouts.mactoolsplugin.zip"
+        "sha256" : "41cff2c1fa815ed70c6cb2625152dfd231a6b292d339e7752d55400d19443a69",
+        "size" : 606658,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/window-layouts.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -30949,7 +31152,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -31010,7 +31213,7 @@
         ]
       },
       "summary" : "移动聚焦窗口并调整其大小",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -31168,9 +31371,9 @@
       },
       "minimumHostVersion" : "1.3.1",
       "package" : {
-        "sha256" : "bb988db0812382661ef9293ba6205cf3cdeea24fca2eaf4086dc442b1559d978",
-        "size" : 325143,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-20/window-manager.mactoolsplugin.zip"
+        "sha256" : "3c61fcb732902f7b0112da7eb3b8875f98e5697ce5ffe5955345596a57ee998a",
+        "size" : 325141,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/window-manager.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -31258,7 +31461,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-20",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -31319,7 +31522,7 @@
         ]
       },
       "summary" : "用快捷键移动、调整和保存窗口布局，并为活跃窗口绘制边框。",
-      "version" : "1.20.1"
+      "version" : "1.28.1"
     },
     {
       "actions" : {
@@ -31642,11 +31845,11 @@
           "summary" : "用可設定快速鍵快速切換正在執行的視窗"
         }
       },
-      "minimumHostVersion" : "2.0.1",
+      "minimumHostVersion" : "2.2.5",
       "package" : {
-        "sha256" : "e0f5217713df07e08b3a267932cdc9d596d7be8c491cbc66d74ac118ab4cd370",
-        "size" : 806029,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/window-switcher.mactoolsplugin.zip"
+        "sha256" : "8b305aa83c947487deb53f6d82f04933ba6240e69c9113c94ce3c86b3515dafd",
+        "size" : 825820,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/window-switcher.mactoolsplugin.zip"
       },
       "permissions" : [
         "accessibility"
@@ -31737,7 +31940,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -31816,7 +32019,7 @@
         }
       },
       "summary" : "用可配置快捷键快速切换正在运行的窗口",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "actions" : {
@@ -32053,9 +32256,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "b771c71f72a760a1d722df545896922b42057355bd5a989689ff82366a51f537",
-        "size" : 309468,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/xcode-clean.mactoolsplugin.zip"
+        "sha256" : "fd44344679fe93afc3743c1daa6c1f46cc299a665178995efadde253d4f114e0",
+        "size" : 309469,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/xcode-clean.mactoolsplugin.zip"
       },
       "permissions" : [
 
@@ -32144,7 +32347,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -32175,7 +32378,7 @@
         ]
       },
       "summary" : "分类清理 Xcode DerivedData、设备支持、归档与缓存",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     },
     {
       "capabilities" : {
@@ -32354,9 +32557,9 @@
       },
       "minimumHostVersion" : "2.0.1",
       "package" : {
-        "sha256" : "95449728c6b2a735a4a449adc09e3642066cba64138541cb27ed79cd77256081",
-        "size" : 298759,
-        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-14/zsh-config.mactoolsplugin.zip"
+        "sha256" : "ee25ffccd2054da4d11d52184f61db81d9812c861ab316df5d38bf9d97e6fa36",
+        "size" : 298771,
+        "url" : "https://github.com/olegy/apps-dist/releases/download/mactools-build-28/zsh-config.mactoolsplugin.zip"
       },
       "permissions" : [
         "automation"
@@ -32460,7 +32663,7 @@
         ]
       },
       "releaseChannel" : null,
-      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-14",
+      "releaseNotesURL" : "https://github.com/olegy/apps-dist/releases/tag/mactools-build-28",
       "requirements" : {
         "applications" : [
 
@@ -32491,7 +32694,7 @@
         ]
       },
       "summary" : "快速编辑 ~/.zshrc 等 zsh 配置文件，支持内联编辑和常用片段快速插入",
-      "version" : "2.14.1"
+      "version" : "2.28.1"
     }
   ],
   "revoked" : [
@@ -32500,6 +32703,6 @@
   "schemaVersion" : 3,
   "signature" : {
     "algorithm" : "ed25519",
-    "value" : "mnt4Xd9EtfvuEfynkACwmxWV2KlldUv/gO88teeqf0pK8QcJz+iw2QwWWm1z/+Vf6C8PzmUUATSthb6VU20VBQ=="
+    "value" : "jC0hAYMP6yFBmDcB1m+3a+Q0cvnXx3lPEsGl/iHVES+8bhbWmF35PreZZ+wWYoEJyGePqKQ9jXsd7n3zwdHWCw=="
   }
 }
