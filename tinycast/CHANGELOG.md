@@ -3,6 +3,31 @@
 What is new in each Tinycast Lite release. The update window shows the section of the version it
 offers.
 
+## 1.5.0
+
+### New
+
+- **Notes are back**: Markdown files in a note window that renders as you type, with a switcher (⌘T), a formatting bar and a choice of paper. The window sits in the Dock and ⌘Tab while open. Shortcut and alias in Settings › Notes.
+- **Window Manager**: move, resize, maximize and restore windows by keyboard, send a window to another display, save and restore layouts per display, focus windows by screen zone and outline the focused one. Turn it on in Settings › Window Manager.
+- **Screenshots**: select a region or a window, then copy it, save it as a PNG, pin it above other windows or read its text and QR codes. Quick Capture Screenshot, Capture Text and Scrolling Screenshot have their own shortcuts in Settings › Screenshot. Tinycast asks for Screen Recording the first time.
+- **Image editor**: arrows, shapes, text, counters, blur and redaction, crop, backdrops and watermarks. Edit opens a capture, Open Image Editor the clipboard's image, and ⌘E an image from Clipboard History.
+
+### Changes
+
+- **Menus are more compact**: ⌘K actions and drop-down menus use shorter rows and show one more row before scrolling.
+- **More icons for Quicklinks and Custom Commands.**
+
+### Fixes
+
+- **An image copied again moves its Clipboard History entry to the top** instead of adding a duplicate.
+- **A paste can no longer land in the wrong app**, and pasting into a note works from Clipboard History, Emoji, Snippets and Search Files.
+- **Reading a selection with a borrowed ⌘C no longer picks up another app's copy.**
+- **Double-tap modifier shortcuts no longer stop working at random.**
+- **macOS 27 permissions**: names match System Settings, and per-app control granted to selected apps is respected.
+- **File Search no longer shows stale results after losing access**, and one unreadable folder no longer fails the whole index.
+- **Uninstall rechecks Full Disk Access** before moving files to the Trash.
+- **Quotes in a Quicklink's link keep the caret inside them.**
+
 ## 1.4.0
 
 ### New
