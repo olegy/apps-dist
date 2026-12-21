@@ -3,6 +3,12 @@
 What is new in each Tinycast Lite release. The update window shows the section of the version it
 offers.
 
+## 1.6.0
+
+### New
+
+- **Solo Display**: a System Action that switches off every display but the one under the pointer, for a monitor you work on with the laptop lid open or a TV in mirror mode. It ends by itself when a display appears or goes or the lid moves, and refuses with fewer than two displays. While it is on, a 🖥️ shows in the search field and a click turns it off.
+
 ## 1.5.0
 
 ### New

@@ -1,12 +1,12 @@
 {
-  "version": "1.5.0",
-  "publishedAt": "2026-12-20T16:33:04Z",
-  "notes": "### New\n\n- **Notes are back**: Markdown files in a note window that renders as you type, with a switcher (⌘T), a formatting bar and a choice of paper. The window sits in the Dock and ⌘Tab while open. Shortcut and alias in Settings › Notes.\n- **Window Manager**: move, resize, maximize and restore windows by keyboard, send a window to another display, save and restore layouts per display, focus windows by screen zone and outline the focused one. Turn it on in Settings › Window Manager.\n- **Screenshots**: select a region or a window, then copy it, save it as a PNG, pin it above other windows or read its text and QR codes. Quick Capture Screenshot, Capture Text and Scrolling Screenshot have their own shortcuts in Settings › Screenshot. Tinycast asks for Screen Recording the first time.\n- **Image editor**: arrows, shapes, text, counters, blur and redaction, crop, backdrops and watermarks. Edit opens a capture, Open Image Editor the clipboard's image, and ⌘E an image from Clipboard History.\n\n### Changes\n\n- **Menus are more compact**: ⌘K actions and drop-down menus use shorter rows and show one more row before scrolling.\n- **More icons for Quicklinks and Custom Commands.**\n\n### Fixes\n\n- **An image copied again moves its Clipboard History entry to the top** instead of adding a duplicate.\n- **A paste can no longer land in the wrong app**, and pasting into a note works from Clipboard History, Emoji, Snippets and Search Files.\n- **Reading a selection with a borrowed ⌘C no longer picks up another app's copy.**\n- **Double-tap modifier shortcuts no longer stop working at random.**\n- **macOS 27 permissions**: names match System Settings, and per-app control granted to selected apps is respected.\n- **File Search no longer shows stale results after losing access**, and one unreadable folder no longer fails the whole index.\n- **Uninstall rechecks Full Disk Access** before moving files to the Trash.\n- **Quotes in a Quicklink's link keep the caret inside them.**",
+  "version": "1.6.0",
+  "publishedAt": "2026-12-21T22:36:46Z",
+  "notes": "### New\n\n- **Solo Display**: a System Action that switches off every display but the one under the pointer, for a monitor you work on with the laptop lid open or a TV in mirror mode. It ends by itself when a display appears or goes or the lid moves, and refuses with fewer than two displays. While it is on, a 🖥️ shows in the search field and a click turns it off.",
   "assets": [
     {
-      "name": "Tinycast-1.5.0.zip",
-      "url": "https://github.com/olegy/apps-dist/releases/download/tinycast-1.5.0/Tinycast-1.5.0.zip",
-      "size": 7807857
+      "name": "Tinycast-1.6.0.zip",
+      "url": "https://github.com/olegy/apps-dist/releases/download/tinycast-1.6.0/Tinycast-1.6.0.zip",
+      "size": 7825712
     }
   ]
 }
