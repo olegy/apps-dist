@@ -1,12 +1,12 @@
 {
-  "version": "1.6.0",
-  "publishedAt": "2026-12-21T22:36:46Z",
-  "notes": "### New\n\n- **Solo Display**: a System Action that switches off every display but the one under the pointer, for a monitor you work on with the laptop lid open or a TV in mirror mode. It ends by itself when a display appears or goes or the lid moves, and refuses with fewer than two displays. While it is on, a 🖥️ shows in the search field and a click turns it off.",
+  "version": "1.6.1",
+  "publishedAt": "2026-12-22T16:48:27Z",
+  "notes": "### Fixes\n\n- **Quick Actions work in notes**: an action run in a Tinycast note reads its selection, or the clipboard when nothing is selected, and puts the result into the note.\n- **Quicklinks, Secrets and Paste Sequentially work in notes too**: a Quicklink reads the text selected in the note, and a secret or the next clipboard entry is pasted into it. Paste and Keep Window Open does the same for clipboard entries and emoji.",
   "assets": [
     {
-      "name": "Tinycast-1.6.0.zip",
-      "url": "https://github.com/olegy/apps-dist/releases/download/tinycast-1.6.0/Tinycast-1.6.0.zip",
-      "size": 7825712
+      "name": "Tinycast-1.6.1.zip",
+      "url": "https://github.com/olegy/apps-dist/releases/download/tinycast-1.6.1/Tinycast-1.6.1.zip",
+      "size": 7829680
     }
   ]
 }

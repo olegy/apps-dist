@@ -3,6 +3,13 @@
 What is new in each Tinycast Lite release. The update window shows the section of the version it
 offers.
 
+## 1.6.1
+
+### Fixes
+
+- **Quick Actions work in notes**: an action run in a Tinycast note reads its selection, or the clipboard when nothing is selected, and puts the result into the note.
+- **Quicklinks, Secrets and Paste Sequentially work in notes too**: a Quicklink reads the text selected in the note, and a secret or the next clipboard entry is pasted into it. Paste and Keep Window Open does the same for clipboard entries and emoji.
+
 ## 1.6.0
 
 ### New
